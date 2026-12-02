@@ -20,7 +20,7 @@ py -3.11 -m venv .venv
 # 3. Install all dependencies (Task 3 needs no extra packages; Tkinter ships with Python on Windows)
 pip install -r requirements.txt
 
-# 4. Run the Task 1 + Task 2 test suite (134 tests)
+# 4. Run the Task 1 + Task 2 test suite
 .\.venv\Scripts\python -m pytest -q
 
 # 5. Run the Task 3 test suite (3 unittest tests, configured separately from pytest.ini)
@@ -56,38 +56,24 @@ cd ..
 
 ---
 
-## 3. Task 2: Adversarial Search — Tank Battle Game (`task2_tank_battle/`)
+## 3. Task 2 — Adversarial Search Tank Battle (`task2_tank_battle/`)
 
-### Requirements Mapping (3.0 Points)
-| Requirement | Implementation & Deliverables | Points |
-| :--- | :--- | :---: |
-| **R1. Zero-Sum Game Formulation** | Formal mathematical definition of $\mathcal{G} = \langle S_0, \text{Players}, \text{Actions}, \text{Result}, \text{Terminal-Test}, U \rangle$, cell-by-cell speed-3 bullet physics, and application of Minimax, Alpha-Beta, and Heuristic Minimax in [`task2_tank_battle/docs/formulation.md`](task2_tank_battle/docs/formulation.md). | **1.0 pt** |
-| **R2. Tank Control & 4-Way Experimental Comparison** | Configurable `AdversarialSearchEngine` (`task2_tank_battle/tank_battle/search/minimax.py`) with `TacticalHeuristicEvaluator`, `MoveOrderer`, and `TranspositionTable`. Benchmarks & tournaments across **1. Minimax**, **2. Alpha-Beta**, **3. Heuristic Minimax**, and **4. Heuristic Minimax + Alpha-Beta** in [`task2_tank_battle/results/`](task2_tank_battle/results/). | **1.5 pts** |
-| **R3. PyGame GUI & External Group Plugin System** | Interactive **PyGame GUI** (`task2_tank_battle/gui_main.py`) with live search telemetry and `PluginLoader` + `SandboxedAgentAdapter` (`task2_tank_battle/external_agents/`) to import and compete against other student groups' algorithms. | **0.5 pt** |
+| Requirement | Evidence | Points |
+|---|---|---:|
+| c21 — Zero-sum game formulation | State, transitions, terminal utility and cutoff formulas in the [formulation](task2_tank_battle/docs/formulation.md). | 1.0 |
+| c22 — Implementation and experimental evaluation | Four matched search configurations, a separate optimization ablation, and a seat-swapped tournament. See [generated trials and charts](task2_tank_battle/results/). | 1.5 |
+| c23 — PyGame and external controllers | Interactive arena with worker decisions and a [trusted Python plugin contract](task2_tank_battle/external_agents/README_PLUGIN.md). | 0.5 |
 
-### Quick Start Commands (Task 2)
-```powershell
-# Launch the interactive PyGame GUI
-.\.venv\Scripts\python task2_tank_battle/gui_main.py
+From the repository root with the Python 3.11 environment active:
 
-# Play a terminal match with ASCII board visualization
-.\.venv\Scripts\python task2_tank_battle/main.py demo --p1 heuristic_alphabeta --p2 alphabeta --map skirmish --depth 3
-
-# Run the R2 4-configuration search benchmark (generates CSV + 3 PNG plots in task2_tank_battle/results/)
-.\.venv\Scripts\python task2_tank_battle/main.py benchmark --depths 1 2 3 4 --trials 3
-
-# Run the R2 head-to-head double round-robin tournament (generates CSVs + tournament PNG plot)
-.\.venv\Scripts\python task2_tank_battle/main.py tournament --depth 3 --maps skirmish standard
+```sh
+python task2_tank_battle/gui_main.py
+python task2_tank_battle/main.py demo --map skirmish --depth 3 --max-turns 100
+python task2_tank_battle/main.py benchmark --depths 1 2 3 4 --trials 7 --seed 7307
+python task2_tank_battle/main.py tournament --depth 3 --maps skirmish standard fortress --max-turns 100
 ```
 
-### Task 2 Experimental Highlights
-- **Alpha-Beta Pruning Efficiency:** Reduces explored game states by **60%–96.4%** at depth 4 while returning the **exact same minimax value** as unpruned Minimax, cutting decision latency from **22.89 ms down to 1.56 ms** (**14.7$\times$ speedup**).
-- **Tournament Performance ($d = 3$, 16 games per agent with side-swapping):**
-  - **4. Heuristic Minimax + Alpha-Beta:** **87.5% win rate** (`13W-2D-1L`), **2.94 ms/move**, **71.7 states/move**.
-  - **3. Heuristic Minimax Search:** **62.5% win rate** (`9W-2D-5L`), 7.66 ms/move, 255.3 states/move.
-  - **2. Alpha-Beta Search:** **50.0% win rate** (`7W-2D-7L`), **1.33 ms/move**, **102.8 states/move**.
-  - **1. Minimax Search:** **50.0% win rate** (`7W-2D-7L`), 3.13 ms/move, 254.6 states/move.
-- Full details: [`task2_tank_battle/README.md`](task2_tank_battle/README.md) and [`task2_tank_battle/docs/formulation.md`](task2_tank_battle/docs/formulation.md).
+The two Alpha-Beta presets preserve the decisions of their matching Minimax presets. Tactical ordering and caching are measured separately. At the tournament limit, surviving sides draw. The standings report actual win percentage and points percentage as separate metrics. The [Task 2 guide](task2_tank_battle/README.md) includes installation for Intel macOS and Windows, interpretation of the results and reproduction instructions.
 
 ---
 
@@ -135,7 +121,7 @@ cd task3_kakuro
 source/
 ├── README.md                            # Unified guide for Task 1, Task 2 & Task 3
 ├── requirements.txt                     # Shared dependencies (python-sat, pyside6, pygame, numpy, pandas, matplotlib, pytest)
-├── pytest.ini                           # Pytest configuration (134 tests for Task 1 & Task 2)
+├── pytest.ini                           # Pytest configuration for Task 1 & Task 2
 ├── task1_nqueens/                       # Task 1: N-Queens (Propositional Logic & Min-Conflicts)
 │   ├── main.py                          # Task 1 CLI
 │   ├── gui_main.py                      # Task 1 PySide6 GUI
@@ -153,7 +139,7 @@ source/
 │   ├── external_agents/                 # External student group plugin directory & guide
 │   ├── results/                         # Task 2 CSVs & Matplotlib charts
 │   ├── tank_battle/                     # Task 2 core, search, agents, experiments, gui
-│   └── tests/                           # 18 Task 2 unit & GUI tests
+│   └── tests/                           # Task 2 regression and GUI tests
 └── task3_kakuro/                        # Task 3: Kakuro (Constraint Satisfaction Problem)
     ├── main.py                          # Task 3 CLI (solve, --groups, --ui)
     ├── README.md                        # Task 3 detailed guide

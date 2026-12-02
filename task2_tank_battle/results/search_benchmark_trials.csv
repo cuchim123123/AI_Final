@@ -1,0 +1,785 @@
+scenario,scenario_title,root_player,root_turn,config_key,config_name,use_alpha_beta,use_heuristic,use_move_ordering,use_transposition_table,depth,completed_depth,trial,trial_order,time_ms,visited_calls,skipped_siblings,tt_lookup_hits,tt_value_hits,chosen_action,score
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,1,1,0.1277999981539324,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,1,2,0.2623000000312459,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,1,3,0.2404000006208662,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,1,4,0.13499999840860255,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,2,1,0.2294000005349517,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,2,2,0.22479999825009145,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,2,3,0.1230000016221311,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,2,4,0.1128999974753242,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,3,1,0.11299999823677354,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,3,2,0.2268999996886123,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,3,3,0.2153999994334299,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,3,4,0.13179999950807542,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,4,1,0.22220000028028153,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,4,2,0.11389999781385995,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,4,3,0.21800000104121864,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,4,4,0.11390000145183876,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,5,1,0.11449999874457717,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,5,2,0.22039999748812988,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,5,3,0.21410000044852495,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,5,4,0.11310000263620168,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,6,1,0.1111999990826007,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,6,2,0.28340000062598847,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,6,3,0.11669999730656855,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,6,4,0.21979999655741267,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,7,1,0.1145999995060265,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,7,2,0.2137000010407064,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,7,3,0.11319999975967221,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,7,4,0.21220000053290278,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,1,1,1.2442000006558374,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,1,2,1.1000999984389637,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,1,3,0.3769000031752512,21,15,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,1,4,0.6589000004169066,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,2,1,1.2132999981986359,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,2,2,0.6325999966065865,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,2,3,1.0558000030869152,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,2,4,0.37370000063674524,21,15,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,3,1,0.4444999976840336,21,15,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,3,2,1.073200000973884,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,3,3,1.2171999987913296,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,3,4,0.6278999971982557,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,4,1,0.6164999977045227,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,4,2,1.0755000002973247,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,4,3,1.2010999998892657,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,4,4,0.3915999986929819,21,15,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,5,1,1.1900999998033512,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,5,2,0.3790000009757932,21,15,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,5,3,1.4373999983945396,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,5,4,1.0998000034305733,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,6,1,0.37320000046747737,21,15,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,6,2,0.6119999998190906,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,6,3,1.0652000019035768,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,6,4,1.1873000003106426,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,7,1,1.0529000028327573,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,7,2,0.6115000032878015,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,7,3,0.36779999936698005,21,15,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,7,4,1.213100000313716,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,1,1,3.4808999989763834,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,1,2,1.1836000012408476,69,51,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,1,3,6.31700000303681,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,1,4,3.234399999200832,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,2,1,1.1945999976887833,69,51,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,2,2,6.258299999899464,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,2,3,3.367200002685422,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,2,4,3.5245999970356934,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,3,1,6.102899998950306,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,3,2,3.5196999997424427,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,3,3,1.7910000024130568,69,51,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,3,4,3.322900000057416,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,4,1,1.2088999974366743,69,51,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,4,2,3.33160000081989,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,4,3,3.9659000030951574,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,4,4,8.761599998251768,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,5,1,5.11509999705595,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,5,2,9.241299998393515,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,5,3,1.3431000006676186,69,51,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,5,4,3.4737999994831625,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,6,1,4.377900000690715,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,6,2,3.4717000016826205,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,6,3,6.592500001715962,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,6,4,1.441999997041421,69,51,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,7,1,3.5119999993185047,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,7,2,1.3096000002406072,69,51,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,7,3,6.274499999562977,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,7,4,3.7018999973952305,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,1,1,20.311800002673408,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,1,2,11.638600000878796,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,1,3,37.68820000186679,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,1,4,4.0742000019236,201,213,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,2,1,19.250800000008894,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,2,2,12.31750000079046,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,2,3,42.13719999825116,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,2,4,4.9748999990697484,201,213,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,3,1,22.487800000817515,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,3,2,3.2886000008147676,201,213,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,3,3,35.43139999965206,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,3,4,11.844000000564847,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,4,1,3.7362999973993283,201,213,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,4,2,11.255800000071758,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,4,3,18.85749999928521,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,4,4,34.75339999931748,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,5,1,11.340500001097098,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,5,2,18.97829999870737,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,5,3,3.1918999993649777,201,213,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,5,4,33.62600000036764,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,6,1,37.80420000111917,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,6,2,3.577299998141825,201,213,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,6,3,11.357300001691328,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,6,4,19.342999999935273,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,7,1,33.2946999988053,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,7,2,3.311199998279335,201,213,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,7,3,11.169699999300065,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,7,4,18.970000000990694,1164,0,0,0,FIRE,9500.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,1,1,0.17099999968195334,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,1,2,0.2406999992672354,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,1,3,0.1740000006975606,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,1,4,0.24059999850578606,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,2,1,0.17690000095171854,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,2,2,0.2520000016374979,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,2,3,0.17210000078193843,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,2,4,0.23549999968963675,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,3,1,0.17840000145952217,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,3,2,0.24710000070626847,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,3,3,0.23839999994379468,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,3,4,0.17439999646740034,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,4,1,0.170899998920504,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,4,2,0.2620999985083472,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,4,3,0.23270000019692816,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,4,4,0.24530000155209564,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,5,1,0.17550000120536424,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,5,2,0.2800999973260332,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,5,3,0.5629999977827538,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,5,4,0.43709999954444356,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,6,1,0.3754999997909181,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,6,2,0.306799996906193,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,6,3,0.42300000131945126,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,6,4,0.2786999975796789,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,7,1,0.38670000139973126,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,7,2,0.27860000045620836,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,7,3,0.4363000007288065,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,7,4,0.2167999991797842,6,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,1,1,0.9338000018033199,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,1,2,0.7849000030546449,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,1,3,0.4617000013240613,18,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,1,4,0.33880000046337955,13,5,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,2,1,0.6599000007554423,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,2,2,0.7188999989011791,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,2,3,0.43139999979757704,18,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,2,4,0.3360999980941415,13,5,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,3,1,0.7994999978109263,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,3,2,1.1644000005617272,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,3,3,0.7684000011067837,18,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,3,4,0.5951999992248602,13,5,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,4,1,0.6231000006664544,18,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,4,2,0.86600000213366,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,4,3,1.1522999993758276,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,4,4,0.4563999973470345,13,5,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,5,1,0.813000002381159,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,5,2,0.6685000007564668,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,5,3,0.6139000033726916,18,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,5,4,0.3432000012253411,13,5,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,6,1,0.7107999990694225,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,6,2,0.3437999985180795,13,5,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,6,3,0.5190000010770746,18,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,6,4,1.00640000164276,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,7,1,0.7368000005953945,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,7,2,0.7998000000952743,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,7,3,0.33340000300086103,13,5,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,7,4,0.4667999965022318,18,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,1,1,1.740399999107467,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,1,2,0.815100000181701,30,30,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,1,3,1.7413999994460028,90,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,1,4,2.768799997284077,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,2,1,1.644199997826945,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,2,2,2.706799998122733,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,2,3,0.7317999989027157,30,30,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,2,4,1.959499997610692,90,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,3,1,1.0784999976749532,30,30,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,3,2,3.0340999983309302,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,3,3,2.9276999994181097,90,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,3,4,1.8291000014869496,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,4,1,1.983400001336122,90,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,4,2,2.8908000022056513,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,4,3,0.6440000033762772,30,30,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,4,4,2.599300001747906,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,5,1,0.8228999977291096,30,30,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,5,2,1.7832000012276694,90,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,5,3,1.588799997989554,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,5,4,2.7334000005794223,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,6,1,1.4455999989877455,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,6,2,2.945000000181608,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,6,3,1.7698999981803354,90,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,6,4,0.9933000001183245,30,30,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,7,1,0.9533000011288095,30,30,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,7,2,1.809299999877112,90,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,7,3,1.6900999980862252,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,7,4,2.842000001692213,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,1,1,16.317200002958998,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,1,2,11.447400000179186,504,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,1,3,4.564300001220545,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,1,4,1.8813000024238136,99,81,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,2,1,15.885799999523442,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,2,2,10.595799998554867,504,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,2,3,4.498800000874326,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,2,4,1.9622999971034005,99,81,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,3,1,4.745700000057695,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,3,2,1.7804999988584314,99,81,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,3,3,16.729700000723824,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,3,4,8.562899998651119,504,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,4,1,1.7585000023245811,99,81,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,4,2,15.769499997986713,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,4,3,8.314700000482844,504,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,4,4,4.5499000007112045,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,5,1,4.359700000350131,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,5,2,1.7822999980126042,99,81,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,5,3,8.167899999534711,504,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,5,4,14.673999998194631,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,6,1,1.99609999981476,99,81,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,6,2,4.377000001113629,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,6,3,8.105799999611918,504,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,6,4,15.131299998756731,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,7,1,1.9098000011581462,99,81,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,7,2,8.0180000004475,504,0,0,0,MOVE_LEFT,0.0
+dodge,Immediate evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,7,3,4.370700000436045,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,7,4,15.733100000943523,504,0,0,0,MOVE_LEFT,-700.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,1,1,0.3804000007221475,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,1,2,0.194800002645934,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,1,3,0.39370000013150275,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,1,4,0.2303000001120381,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,2,1,0.20869999934802763,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,2,2,0.2013000012084376,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,2,3,0.3848999986075796,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,2,4,0.3729999989445787,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,3,1,0.3713000005518552,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,3,2,0.36589999945135787,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,3,3,0.1947999990079552,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,3,4,0.20090000180061907,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,4,1,0.18929999714600854,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,4,2,0.3701999994518701,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,4,3,0.194500000361586,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,4,4,0.3635000030044466,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,5,1,0.19640000027720816,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,5,2,0.36190000173519365,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,5,3,0.20489999951678328,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,5,4,0.3666000011435244,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,6,1,0.3708000003825873,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,6,2,0.37039999733678997,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,6,3,0.19660000180010684,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,6,4,0.1877999966382049,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,7,1,0.3844999991997611,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,7,2,0.22009999884176068,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,7,3,0.37199999860604294,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,7,4,0.19299999985378236,6,0,0,0,MOVE_DOWN,0.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,1,1,0.6443999991461169,21,15,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,1,2,1.2236999973538332,36,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,1,3,1.2965000023541506,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,1,4,0.8068999995884951,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,2,1,1.0048999974969774,36,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,2,2,0.8104999978968408,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,2,3,0.6208999984664842,21,15,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,2,4,1.2074000005668495,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,3,1,0.8044999995036051,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,3,2,1.2400000014167745,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,3,3,0.986300001386553,36,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,3,4,0.6757000010111369,21,15,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,4,1,0.8108000001811888,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,4,2,0.6242999988899101,21,15,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,4,3,1.2147999987064395,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,4,4,1.0026000018115155,36,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,5,1,1.0017999993578997,36,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,5,2,2.3740999968140386,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,5,3,1.2972000004083384,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,5,4,1.113500002247747,21,15,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,6,1,0.771099999838043,21,15,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,6,2,1.471699997637188,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,6,3,1.0865999975067098,36,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,6,4,0.8606999981566332,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,7,1,1.2900000001536682,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,7,2,1.0608000011416152,36,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,7,3,0.685800001519965,21,15,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,7,4,0.8533000000170432,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,1,1,2.0599000017682556,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,1,2,0.9866000000329223,38,40,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,1,3,3.504700001940364,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,1,4,2.669199999218108,108,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,2,1,3.5010999999940395,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,2,2,2.4088999998639338,108,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,2,3,2.073999999993248,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,2,4,0.9772000012162607,38,40,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,3,1,3.51530000261846,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,3,2,2.5641000029281713,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,3,3,1.2275999979465269,38,40,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,3,4,2.367600001889514,108,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,4,1,2.3421000005328096,108,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,4,2,2.0345999982964713,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,4,3,3.4840999978769105,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,4,4,0.9699000002001412,38,40,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,5,1,4.472100001294166,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,5,2,2.0388999982969835,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,5,3,2.346199999010423,108,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,5,4,0.9575000003678724,38,40,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,6,1,0.9950000021490268,38,40,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,6,2,2.6594999981170986,108,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,6,3,1.9881000007444527,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,6,4,4.0585999995528255,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,7,1,3.3312000014120713,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,7,2,1.0576999993645586,38,40,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,7,3,2.3050000017974526,108,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,7,4,1.9849000018439256,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,1,1,1.7116000017267652,85,95,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,1,2,5.851400001120055,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,1,3,9.004899999126792,534,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,1,4,16.469999998662388,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,2,1,6.896500002767425,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,2,2,1.6972000012174249,85,95,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,2,3,9.71919999938109,534,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,2,4,16.046700002334546,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,3,1,16.39689999865368,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,3,2,1.7336999990220647,85,95,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,3,3,9.308400000008987,534,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,3,4,7.0683000012650155,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,4,1,16.74310000089463,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,4,2,1.741200001561083,85,95,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,4,3,8.91819999742438,534,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,4,4,6.103600000642473,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,5,1,7.11800000135554,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,5,2,17.319900001893984,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,5,3,1.753700002154801,85,95,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,5,4,8.864200000971323,534,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,6,1,8.878100001311395,534,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,6,2,16.286999998555984,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,6,3,6.186999999044929,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,6,4,1.7789999983506277,85,95,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,7,1,9.098599999560975,534,0,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,7,2,1.7067999979190063,85,95,0,0,MOVE_LEFT,0.0
+delayed_dodge,Delayed evasion,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,7,3,16.381699999328703,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,7,4,6.108000001404434,206,160,0,0,MOVE_LEFT,-1140.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,1,1,0.18210000052931719,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,1,1,1,2,0.09810000119614415,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,1,3,0.21859999833395705,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,1,4,0.10040000051958486,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,2,1,0.1871999993454665,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,1,1,2,2,0.09959999806596898,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,2,3,0.09270000009564683,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,2,4,0.19469999824650586,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,3,1,0.1871999993454665,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,3,2,0.10400000246590935,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,3,3,0.1993000005313661,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,1,1,3,4,0.09860000136541203,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,4,1,0.18819999968400225,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,1,1,4,2,0.09700000009615906,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,4,3,0.09359999967273325,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,4,4,0.18600000112201087,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,5,1,0.18429999909130856,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,5,2,0.10200000178883784,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,1,1,5,3,0.09409999984200113,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,5,4,0.18810000256053172,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,1,1,6,1,0.0990999978967011,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,6,2,0.18760000239126384,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,6,3,0.09700000009615906,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,6,4,0.20600000061676838,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,7,1,0.185500000952743,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,1,1,7,2,0.09810000119614415,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,7,3,0.094600000011269,6,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,7,4,0.18389999968349002,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,2,2,1,1,0.6399000012606848,42,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,1,2,1.6212999980780296,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,1,3,0.5856999996467493,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,1,4,0.26280000020051375,17,25,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,2,2,2,1,0.693500001943903,42,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,2,2,0.523299997439608,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,2,3,0.2609000002848916,17,25,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,2,4,1.2734000010823365,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,3,1,0.5173999998078216,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,2,2,3,2,0.6262999995669816,42,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,3,3,0.2822999995260034,17,25,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,3,4,1.1888999979419168,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,2,2,4,1,0.637799999822164,42,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,4,2,0.4965999978594482,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,4,3,0.25400000231456943,17,25,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,4,4,1.1936000009882264,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,5,1,1.2442000006558374,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,5,2,0.49109999963548034,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,2,2,5,3,0.6415000025299378,42,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,5,4,0.26060000163852237,17,25,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,6,1,0.2538999979151413,17,25,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,6,2,1.208599998790305,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,2,2,6,3,0.6317999977909494,42,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,6,4,0.780099999246886,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,7,1,0.5294000002322719,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,7,2,0.25610000011511147,17,25,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,2,2,7,3,0.6252999992284458,42,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,7,4,1.214200001413701,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,1,1,0.9174000006169081,58,50,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,1,2,10.556500001257518,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,1,3,3.2796000014059246,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,3,3,1,4,4.0802999974403065,258,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,2,1,8.301899997604778,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,2,2,0.9626999999454711,58,50,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,3,3,2,3,4.063099997438258,258,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,2,4,2.9884000032325275,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,3,3,3,1,4.060599996591918,258,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,3,2,8.347400002094219,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,3,3,0.9500999985903036,58,50,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,3,4,2.8974999986530747,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,4,1,0.938299999688752,58,50,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,4,2,9.00250000267988,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,3,3,4,3,4.110900001251139,258,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,4,4,3.0428999998548534,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,5,1,2.9823000004398637,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,3,3,5,2,4.340399998909561,258,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,5,3,0.9356999980809633,58,50,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,5,4,7.856899999751477,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,6,1,3.169800002069678,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,6,2,8.344200003193691,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,3,3,6,3,4.024300000310177,258,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,6,4,0.9315999996033497,58,50,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,7,1,3.412500002013985,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,3,3,7,2,4.030200001579942,258,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,7,3,0.9234999997715931,58,50,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,7,4,7.571699999971315,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,1,1,10.066200000437675,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,4,4,1,2,26.30739999949583,1542,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,1,3,2.0724999994854443,136,224,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,1,4,46.5122000023257,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,2,1,11.745100000553066,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,2,2,47.46009999871603,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,4,4,2,3,26.06759999980568,1542,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,2,4,3.066400000534486,136,224,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,3,1,2.1389000030467287,136,224,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,4,4,3,2,23.73240000088117,1542,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,3,3,46.108800001093186,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,3,4,9.91260000228067,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,4,1,51.4712000003783,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,4,2,10.79109999773209,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,4,3,2.135300001100404,136,224,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,4,4,4,4,25.901699998939876,1542,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,5,1,11.272100000496721,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,4,4,5,2,27.63980000236188,1542,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,5,3,52.96409999937168,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,5,4,2.4359000017284416,136,224,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,4,4,6,1,26.489300002140226,1542,0,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,6,2,47.485999999480555,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,6,3,2.116399999067653,136,224,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,6,4,10.840399998414796,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,7,1,2.1458999981405213,136,224,0,0,MOVE_UP,0.0
+duel_replay,Replayed duel position,1,8,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,7,2,53.310600000259,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,7,3,11.268500002188375,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,minimax,1. Minimax Search,False,False,False,False,4,4,7,4,28.916499999468215,1542,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,1,1,1.8400000008114148,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,1,2,0.4454000008990988,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,1,3,0.23909999799798243,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,1,4,0.8220999989134725,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,2,1,1.7450000013923272,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,2,2,0.7002999991527759,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,2,3,0.8119000012811739,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,2,4,0.7269999987329356,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,3,1,0.7933999986562412,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,3,2,0.3136999985144939,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,3,3,0.35040000148001127,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,3,4,0.7449999975506216,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,4,1,0.37650000012945384,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,4,2,0.18629999976838008,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,4,3,0.20450000010896474,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,4,4,0.49279999802820385,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,5,1,0.5094999978609849,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,5,2,0.18589999672258273,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,5,3,0.1843999998527579,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,5,4,0.3347999991092365,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,6,1,0.14680000094813295,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,6,2,0.21829999968758784,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,6,3,0.2111000030708965,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,6,4,0.11040000026696362,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,7,1,0.20140000196988694,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,7,2,0.17889999799081124,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,7,3,0.18080000154441223,6,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,7,4,0.20170000061625615,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,1,1,0.8185000006051268,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,1,2,1.3103999990562443,42,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,1,3,0.5115999992995057,17,25,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,1,4,2.083300001686439,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,2,1,1.6130000003613532,42,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,2,2,1.1607000014919322,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,2,3,2.2352999985741917,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,2,4,0.5687000011675991,17,25,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,3,1,1.1515000005601905,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,3,2,1.9364999971003272,42,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,3,3,1.0794000008900184,17,25,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,3,4,3.097100001468789,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,4,1,1.2600999980350025,42,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,4,2,2.952699996967567,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,4,3,0.5271999980323017,17,25,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,4,4,1.6617999972368125,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,5,1,4.05250000039814,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,5,2,1.2929999975312967,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,5,3,0.6802999996580184,17,25,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,5,4,1.1920000033569522,42,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,6,1,1.7555000013089739,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,6,2,0.7278000011865515,42,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,6,3,1.333700001850957,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,6,4,0.976999999693362,17,25,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,7,1,1.4604999996663537,42,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,7,2,0.662200000078883,17,25,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,7,3,1.2043999995512422,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,7,4,2.384100000199396,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,1,1,1.5372999987448566,58,50,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,1,2,9.92210000185878,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,1,3,6.953599997359561,258,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,1,4,4.961499998898944,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,2,1,4.867699997703312,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,2,2,14.86020000083954,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,2,3,1.030199997330783,58,50,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,2,4,6.649400002061157,258,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,3,1,13.061300000117626,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,3,2,1.681300000200281,58,50,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,3,3,6.189699997776188,258,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,3,4,4.5339999996940605,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,4,1,8.336300001246855,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,4,2,4.63839999792981,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,4,3,1.3093999987177085,58,50,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,4,4,4.647000001568813,258,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,5,1,0.9873999988485593,58,50,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,5,2,12.660399999731453,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,5,3,3.9942000003065914,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,5,4,4.328800001530908,258,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,6,1,4.082600000401726,258,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,6,2,1.095700001314981,58,50,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,6,3,7.135200001357589,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,6,4,3.1888000012259,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,7,1,7.94319999840809,258,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,7,2,5.25289999859524,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,7,3,0.9922999997797888,58,50,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,7,4,7.556100001238519,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,1,1,23.750799999106675,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,1,2,37.61569999915082,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,1,3,1.9623000007413793,129,225,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,1,4,5.942600000707898,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,2,1,24.001600002520718,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,2,2,6.003899998177076,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,2,3,1.9322000007377937,129,225,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,2,4,36.88740000143298,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,3,1,41.88799999974435,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,3,2,6.398500001523644,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,3,3,23.548199998913333,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,3,4,2.02500000159489,129,225,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,4,1,2.4195000005420297,129,225,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,4,2,41.71910000150092,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,4,3,6.534000000101514,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,4,4,23.242700000992045,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,5,1,27.934399997320725,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,5,2,2.1016999999119435,129,225,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,5,3,7.03599999906146,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,5,4,47.45760000150767,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,6,1,5.999000000883825,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,6,2,36.41870000137715,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,6,3,2.29369999942719,129,225,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,6,4,23.929400002089096,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,7,1,6.214599998202175,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,7,2,23.504199998569675,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,7,3,2.0130000011704396,129,225,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,7,4,38.38770000220393,1554,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,1,1,0.1602000011189375,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,1,2,0.10029999975813553,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,1,1,1,3,0.0957000011112541,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,1,4,0.16479999976581894,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,1,1,2,1,0.09789999967324547,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,2,2,0.161899999511661,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,2,3,0.15970000094966963,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,2,4,0.09719999798107892,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,3,1,0.09340000178781338,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,1,1,3,2,0.09309999950346537,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,3,3,0.1627000019652769,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,3,4,0.1751000017975457,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,4,1,0.15859999984968454,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,4,2,0.10029999975813553,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,4,3,0.16340000001946464,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,1,1,4,4,0.0959999997576233,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,1,1,5,1,0.09399999908055179,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,5,2,0.16239999968092889,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,5,3,0.09809999755816534,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,5,4,0.16140000298037194,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,6,1,0.09730000238050707,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,6,2,0.16029999824240804,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,6,3,0.16119999781949446,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,1,1,6,4,0.09950000094249845,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,7,1,0.10760000077425502,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,7,2,0.1650000012887176,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,7,3,0.15889999849605374,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,1,1,7,4,0.09639999916544184,6,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,1,1,0.2635000018926803,17,25,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,1,2,0.9759999993548263,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,2,2,1,3,0.5792999982077163,42,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,1,4,0.6162999998196028,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,2,2,2,1,0.5858000004081987,42,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,2,2,0.6240000002435409,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,2,3,0.25860000096145086,17,25,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,2,4,1.1333000002196059,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,3,1,0.301799998851493,17,25,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,2,2,3,2,0.5774999990535434,42,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,3,3,0.9707000026537571,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,3,4,0.6204999990586657,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,2,2,4,1,0.5744999980379362,42,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,4,2,0.25660000028437935,17,25,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,4,3,0.6330000032903627,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,4,4,0.9599000004527625,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,5,1,0.6170000015117694,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,2,2,5,2,0.5826999986311421,42,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,5,3,0.25649999952293,17,25,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,5,4,0.9658000017225277,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,6,1,0.2563999987614807,17,25,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,2,2,6,2,0.5668999983754475,42,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,6,3,0.9663000018917955,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,6,4,0.6298999978753272,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,2,2,7,1,0.5724000002373941,42,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,7,2,0.9524999986751936,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,7,3,0.6297999971138779,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,7,4,0.25800000003073364,17,25,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,1,1,6.3473000009253155,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,1,2,0.9226000001945067,58,50,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,3,3,1,3,3.9189999988593627,258,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,1,4,2.4693000013940036,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,2,1,6.310799999482697,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,2,2,2.5567000011506025,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,3,3,2,3,3.846200001135003,258,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,2,4,0.9061999990080949,58,50,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,3,1,0.9127999983320478,58,50,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,3,2,6.332000000838889,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,3,3,3,3,4.091099999641301,258,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,3,4,2.4164999995264225,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,4,1,2.426999999443069,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,3,3,4,2,3.8419000011344906,258,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,4,3,6.354099998134188,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,4,4,0.9133000021392945,58,50,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,5,1,0.9257000019715633,58,50,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,5,2,6.299900000158232,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,3,3,5,3,3.8324000015563797,258,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,5,4,2.558399999543326,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,3,3,6,1,3.9707999967504293,258,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,6,2,2.2313000008580275,58,50,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,6,3,6.587300002138363,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,6,4,2.4672999970789533,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,7,1,2.5621999993745703,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,3,3,7,2,4.317599999922095,258,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,7,3,0.9470000004512258,58,50,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,7,4,6.697699998767348,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,1,1,1.9945999993069563,129,225,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,1,2,39.53460000047926,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,4,4,1,3,23.196699999971315,1554,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,1,4,6.75760000012815,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,2,1,6.521600000269245,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,2,2,2.058599999145372,129,225,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,4,4,2,3,24.185600002965657,1554,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,2,4,39.99879999901168,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,3,1,7.102200001099845,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,3,2,2.0607000005838927,129,225,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,4,4,3,3,23.571199999423698,1554,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,3,4,38.231200000154786,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,4,1,6.45299999814597,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,4,2,38.589100000535836,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,4,3,1.9853999983752146,129,225,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,4,4,4,4,22.448900002927985,1554,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,5,1,2.0671999991463963,129,225,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,5,2,39.66479999871808,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,4,4,5,3,24.996100000862498,1554,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,5,4,7.383500000287313,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,4,4,6,1,35.15519999928074,1554,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,6,2,2.2872000008646864,129,225,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,6,3,45.99120000057155,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,6,4,7.87309999941499,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,7,1,45.65540000112378,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,minimax,1. Minimax Search,False,False,False,False,4,4,7,2,28.769099997589365,1554,0,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,7,3,6.956299999728799,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,7,4,2.0716999970318284,129,225,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,1,1,0.10699999984353781,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,1,2,0.1940000001923181,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,1,3,0.10960000145132653,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,1,4,0.1872000029834453,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,2,1,0.2759000017249491,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,2,2,0.11319999975967221,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,2,3,0.1866000020527281,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,2,4,0.33630000325501896,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,3,1,0.1295000001846347,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,3,2,0.18219999765278772,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,3,3,0.10730000212788582,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,3,4,0.17519999892101623,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,4,1,0.17600000137463212,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,4,2,0.17890000162879005,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,4,3,0.20090000180061907,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,4,4,0.10939999992842786,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,5,1,0.17519999892101623,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,5,2,0.10420000035082921,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,5,3,0.1019000010273885,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,5,4,0.19909999900846742,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,6,1,0.1778999976522755,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,6,2,0.17719999959808774,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,6,3,0.11079999967478216,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,6,4,0.10400000246590935,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,1,1,7,1,0.19019999672309496,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,1,1,7,2,0.19859999883919954,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,1,1,7,3,0.1830000001064036,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,1,1,7,4,0.10599999950500205,6,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,1,1,0.568899999052519,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,1,2,1.9535999999789055,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,1,3,1.497400000516791,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,1,4,0.7722000009380281,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,2,1,4.442499997821869,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,2,2,0.8469999993394595,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,2,3,0.3834000017377548,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,2,4,0.5945000011706725,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,3,1,0.7941000003484078,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,3,2,1.571100001456216,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,3,3,0.6041000015102327,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,3,4,0.371000001905486,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,4,1,0.36589999945135787,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,4,2,1.1403000025893562,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,4,3,0.614199998381082,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,4,4,1.2962000000698026,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,5,1,0.3668999997898936,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,5,2,0.7521000006818213,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,5,3,1.6324000025633723,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,5,4,0.7772000026307069,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,6,1,0.2978000011353288,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,6,2,0.7053999979689252,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,6,3,2.4277000011352357,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,6,4,1.2964000015927013,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,2,2,7,1,0.5874999988009222,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,2,2,7,2,1.810099998692749,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,2,2,7,3,1.1689000020851381,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,2,2,7,4,0.33320000147796236,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,1,1,7.052300003124401,258,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,1,2,10.35290000072564,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,1,3,2.8640999989875127,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,1,4,1.0514999994484242,58,50,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,2,1,6.2050000015005935,258,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,2,2,1.8012000000453554,58,50,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,2,3,7.274299998243805,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,2,4,2.1852000027138274,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,3,1,0.9946999998646788,58,50,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,3,2,4.421800000272924,258,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,3,3,1.842699999542674,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,3,4,8.411200000409735,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,4,1,2.2339999995892867,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,4,2,1.0322999987693038,58,50,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,4,3,7.109999998647254,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,4,4,4.202000000077533,258,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,5,1,4.598299998178845,258,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,5,2,1.0125999979209155,58,50,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,5,3,2.0541000012599397,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,5,4,7.042300003377022,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,6,1,1.0511999971640762,58,50,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,6,2,4.155700000410434,258,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,6,3,7.9987000026449095,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,6,4,2.5892999983625486,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,3,3,7,1,10.753300000942545,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,3,3,7,2,1.9036000012420118,58,50,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,3,3,7,3,4.724599999462953,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,3,3,7,4,6.842799997684779,258,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,1,1,25.76250000129221,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,1,2,2.1465000027092174,129,225,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,1,3,45.042499998089625,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,1,4,5.037900002207607,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,2,1,2.0599000017682556,129,225,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,2,2,46.14130000118166,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,2,3,29.88790000017616,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,2,4,5.969800000457326,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,3,1,46.3951999990968,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,3,2,28.952100001333747,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,3,3,6.459199998062104,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,3,4,5.301999997755047,129,225,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,4,1,7.86819999848376,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,4,2,4.170899999735411,129,225,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,4,3,52.14779999732855,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,4,4,30.610099998739315,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,5,1,2.5461000004725065,129,225,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,5,2,28.20140000039828,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,5,3,6.244100000913022,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,5,4,43.9912000001641,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,6,1,28.395799999998417,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,6,2,48.00800000157324,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,6,3,2.318099999683909,129,225,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,6,4,6.203600001754239,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,alphabeta,2. Alpha-Beta Search,True,False,False,False,4,4,7,1,2.495900000212714,129,225,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_minimax,3. Heuristic Minimax Search,False,True,False,False,4,4,7,2,65.84289999955217,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,minimax,1. Minimax Search,False,False,False,False,4,4,7,3,37.91140000248561,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,True,True,False,False,4,4,7,4,5.857399999513291,211,299,0,0,MOVE_UP,0.0

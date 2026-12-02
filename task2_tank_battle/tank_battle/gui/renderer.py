@@ -7,7 +7,7 @@ import pygame
 
 from ..core.entities import Base, Bullet, Tank
 from ..core.state import GameState
-from ..core.types import BASE_INITIAL_HP, Direction, TANK_INITIAL_HP, WALL_INITIAL_HP
+from ..core.types import BASE_INITIAL_HP, TANK_INITIAL_HP, WALL_INITIAL_HP
 
 # Color Palette (High-Contrast Dark Tactical Theme)
 BG_COLOR = (15, 23, 42)          # Slate 900
@@ -24,7 +24,6 @@ WALL_HP3_COLOR = (180, 83, 9)    # Amber 700 (Intact brick wall, HP=3)
 WALL_HP2_COLOR = (217, 119, 6)   # Amber 600 (Cracked brick wall, HP=2)
 WALL_HP1_COLOR = (245, 158, 11)  # Amber 500 (Heavily damaged wall, HP=1)
 WALL_MORTAR = (69, 26, 3)
-STEEL_COLOR = (148, 163, 184)    # Slate 400
 
 HP_GOOD = (34, 197, 94)          # Green 500
 HP_WARN = (234, 179, 8)          # Yellow 500
@@ -38,9 +37,9 @@ class ArenaRenderer:
     def __init__(self, rect: pygame.Rect) -> None:
         self.rect = rect
         pygame.font.init()
-        self.font_small = pygame.font.SysFont("Consolas", 13, bold=True)
-        self.font_badge = pygame.font.SysFont("Consolas", 15, bold=True)
-        self.font_banner = pygame.font.SysFont("Segoe UI", 28, bold=True)
+        self.font_small = pygame.font.SysFont(("Consolas", "Menlo"), 13, bold=True)
+        self.font_badge = pygame.font.SysFont(("Consolas", "Menlo"), 15, bold=True)
+        self.font_banner = pygame.font.SysFont(("Segoe UI", "Helvetica"), 28, bold=True)
 
     def draw(self, surface: pygame.Surface, state: GameState) -> None:
         """Draw the complete game arena onto `surface` within `self.rect`."""
@@ -53,7 +52,7 @@ class ArenaRenderer:
         origin_x = self.rect.x + (self.rect.width - board_w) // 2
         origin_y = self.rect.y + (self.rect.height - board_h) // 2
 
-        # 1. Draw Grid Background Tiles
+        # Draw Grid Background Tiles
         for r in range(state.height):
             for c in range(state.width):
                 tile_rect = pygame.Rect(
@@ -66,28 +65,24 @@ class ArenaRenderer:
                 pygame.draw.rect(surface, color, tile_rect)
                 pygame.draw.rect(surface, GRID_LINE, tile_rect, 1)
 
-        # 2. Draw Indestructible Steel Walls
-        for (r, c) in state.steel_walls:
-            self._draw_steel_wall(surface, origin_x, origin_y, r, c, cell_size)
-
-        # 3. Draw Destructible Brick Walls (HP = 3, 2, 1)
+        # Draw Destructible Brick Walls (HP = 3, 2, 1)
         for (r, c), hp in state.walls.items():
             self._draw_brick_wall(surface, origin_x, origin_y, r, c, cell_size, hp)
 
-        # 4. Draw Bases (Initial HP = 9)
+        # Draw Bases (Initial HP = 9)
         for pid, base in state.bases.items():
             self._draw_base(surface, origin_x, origin_y, cell_size, base)
 
-        # 5. Draw Tanks (Initial HP = 6)
+        # Draw Tanks (Initial HP = 6)
         for pid, tank in state.tanks.items():
             self._draw_tank(surface, origin_x, origin_y, cell_size, tank)
 
-        # 6. Draw Active Bullets (Speed = 3 cells/cycle)
+        # Draw Active Bullets (Speed = 3 cells/cycle)
         for bullet in state.bullets:
             if state.in_bounds(bullet.row, bullet.col):
                 self._draw_bullet(surface, origin_x, origin_y, cell_size, bullet)
 
-        # 7. Draw Recent Collision Events (Visual Flash Ring)
+        # Draw Recent Collision Events (Visual Flash Ring)
         for ev in state.events:
             pos = ev.get("pos")
             if pos and state.in_bounds(pos[0], pos[1]):
@@ -133,14 +128,6 @@ class ArenaRenderer:
             lbl,
             (rect.centerx - lbl.get_width() // 2, rect.centery - lbl.get_height() // 2),
         )
-
-    def _draw_steel_wall(
-        self, surface: pygame.Surface, ox: int, oy: int, r: int, c: int, size: int
-    ) -> None:
-        pad = 3
-        rect = pygame.Rect(ox + c * size + pad, oy + r * size + pad, size - 2 * pad, size - 2 * pad)
-        pygame.draw.rect(surface, STEEL_COLOR, rect, border_radius=4)
-        pygame.draw.rect(surface, (226, 232, 240), rect, 2, border_radius=4)
 
     def _draw_base(
         self, surface: pygame.Surface, ox: int, oy: int, size: int, base: Base

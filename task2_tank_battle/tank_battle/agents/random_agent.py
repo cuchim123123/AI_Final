@@ -1,4 +1,4 @@
-"""Simple baseline agents (RandomAgent and RuleBasedGreedyAgent)."""
+"""Uniform random controller for informal matches."""
 from __future__ import annotations
 
 import random
@@ -26,7 +26,7 @@ class RandomAgent(BaseAgent):
             chosen_action=act,
             score=0.0,
             depth_reached=0,
-            nodes_explored=1,
+            nodes_explored=0,
             time_s=time.perf_counter() - t0,
         )
         return act

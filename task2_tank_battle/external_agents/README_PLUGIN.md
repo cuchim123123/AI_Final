@@ -1,34 +1,38 @@
-# External Student Group Algorithm Plugin Guide (Requirement 3)
+# External Tank Battle controllers
 
-This directory (`external_agents/`) is automatically scanned by the Tank Battle CLI and PyGame GUI so algorithms developed by different student groups can compete head-to-head under the exact same game environment.
+Place a trusted Python file in `task2_tank_battle/external_agents/`. Press **P** or **Rescan external agents** in the GUI, then cycle the P1 or P2 controller until the filename appears. Files named `_*.py` are skipped. Run a match against any built-in controller or a second plugin. The activity uses the same board rules in the GUI, demo and tournament.
 
-## How to Add Your Group's Algorithm
+From the repository root, a Python environment with Task 2 dependencies can launch a known controller directly:
 
-Drop any `.py` file (e.g. `group_alpha_agent.py`) into `external_agents/`, or load it directly in the PyGame GUI using the **"Load External Agent (.py)"** button.
-
-Your Python file can use **either** a Class-based or Function-based interface:
-
-### Option A: Class-Based Agent
-```python
-AGENT_NAME = "GroupAlpha_TankAI"
-
-class GroupAlphaAgent:
-    def get_action(self, state) -> str:
-        # `state` is a safe clone of GameState
-        # Return one of: "MOVE_UP", "MOVE_DOWN", "MOVE_LEFT", "MOVE_RIGHT", "FIRE", "STAY"
-        return "FIRE"
+```sh
+python task2_tank_battle/gui_main.py --p1 human --p2 plugin:sample_student_agent
+python task2_tank_battle/main.py demo --p1 heuristic_alphabeta --p2 plugin:sample_student_agent
 ```
 
-### Option B: Function-Based Agent
-```python
-AGENT_NAME = "GroupBeta_FuncAI"
+The CLI demo also accepts an absolute `.py` path as a controller spec.
 
-def get_action(state) -> str:
-    return "MOVE_UP"
+## Define a controller
+
+The shortest contract is a module-level function:
+
+```python
+AGENT_NAME = "Student example"
+
+def get_action(state):
+    tank = state.tanks[state.current_player]
+    return "FIRE" if tank.direction.name == "UP" else "MOVE_UP"
 ```
 
-*(Optional)* Set `USE_DICT_STATE = True` at the top of your file if your function prefers receiving a plain Python `dict` (`state.to_dict()`) instead of a `GameState` object.
+Use `get_action(state)` or `choose_action(state)`. The loader first checks for an explicit zero-argument `create_agent()` returning an object with a decision method, then for a module function, then for a locally declared, zero-argument class with a decision method. Prefer a factory when the file contains multiple controller classes or constructors require arguments. The loader creates fresh controller instances for new matches.
 
-## Safety & Fair Play Guarantees
-* **State Isolation:** Every call to `get_action(state)` receives a defensive clone of the game state, so external code cannot accidentally or intentionally mutate the live board.
-* **Action Validation:** Returned strings or `Action` enums are validated; invalid returns safely default to `STAY`.
+Return one of `MOVE_UP`, `MOVE_DOWN`, `MOVE_LEFT`, `MOVE_RIGHT`, `FIRE` or `STAY` as a string or `tank_battle.core.types.Action`. Case-insensitive aliases such as `UP`, `SHOOT` and `WAIT` are supported. An ordinary exception or invalid action uses `STAY` for that turn and reports the failure.
+
+## Choose an observation
+
+By default the argument is an independent `GameState` snapshot. The game advances only the authoritative board after action selection. Snapshots include both tanks, both bases, destructible walls, projectiles, the acting player, and timing information. Object observations expose helpers such as `in_bounds(row, col)` and `is_cell_blocked(row, col)`. An opponent acts after this controller’s one move and projectile updates.
+
+Set `USE_DICT_STATE = True` at module level for a plain, JSON-serializable snapshot. Board size is `width` × `height`. Python keys in `tanks` and `bases` are integer player IDs. `walls` maps `"row,col"` to HP, and `bullets` is an ordered list of owner, row, column and direction records. `turn` counts individual actions. `max_turns` is either the match limit or `None` for a game that ends through destruction.
+
+## Execution and failures
+
+Plugins are Python code running with the host process’s permissions. Use files and dependencies you trust. Snapshot copying protects ordinary board data. The GUI runs imports, initialization and decisions in a single background worker, while PyGame input and drawing stay on the main thread. Pause holds a completed automatic decision and reset discards decisions from the previous match. After reset a new controller operation waits for the occupied worker to finish. There is no execution deadline. CLI and tournament calls wait synchronously for a selected controller.

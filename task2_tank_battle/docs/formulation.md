@@ -1,160 +1,68 @@
-# Task 2: Adversarial Search — Tank Battle Game
-## Formal Zero-Sum Game Formulation & Algorithmic Analysis
+# Task 2 — Tank Battle formulation
 
----
+## Game model
 
-## 1. Zero-Sum Game Formulation (Requirement 1 — 1.0 Point)
+Tank Battle is a deterministic, two-player, perfect-information, zero-sum game. The game is specified by an initial state, the player to act, available actions, a transition function, terminal states and a utility. Player 1 maximizes the utility defined below. Player 2 minimizes it and has utility equal to its negative.
 
-We formulate the **Tank Battle Game** as a deterministic, two-player, turn-based **Zero-Sum Game** of perfect information:
+The state is `s = (W, H, T₁, T₂, B₁, B₂, M, L, p, t, h)`. `W` and `H` are the grid dimensions. A tank `Tᵢ` has a position, a cardinal facing and HP. A base `Bᵢ` has a position and HP. `M` maps each remaining brick cell to HP. `L` is a list of bullets, each with an owner, position and direction. `p` is the current player, `t` counts completed plies and `h` is an optional shared match limit. Standard play has no limit. Player 1 moves first on the supplied openings. Events used for rendering do not enter the game model.
 
-$$\mathcal{G} = \langle S_0, \text{Players}, \text{Player}(s), \text{Actions}(s), \text{Result}(s, a), \text{Terminal-Test}(s), U(s, p) \rangle$$
+| Entity | Starting HP | Damage per hit |
+|---|---:|---:|
+| Tank | 6 | 1 |
+| Base | 9 | 1 |
+| Brick wall | 3 | 1 |
 
-### 1.1 Game State ($s \in \mathcal{S}$)
-On a discrete 2D grid of dimensions $W \times H$ (rows $r \in \{0, \dots, H-1\}$, columns $c \in \{0, \dots, W-1\}$), a game state $s$ is a 7-tuple:
+Custom tactical scenarios start at specified midgame HP and projectile positions. The ordinary arenas start at full HP.
 
-$$s = \langle T_1, T_2, B_1, B_2, \mathcal{W}, \mathcal{B}, p_{\text{curr}}, t \rangle$$
+## Actions and transition
 
-where:
-- **Tanks ($T_1, T_2$):** Each tank $T_i = (r_i, c_i, d_i, hp_i)$ for player $i \in \{1, 2\}$ has grid coordinates $(r_i, c_i)$, facing direction $d_i \in \{\text{UP}, \text{DOWN}, \text{LEFT}, \text{RIGHT}\}$ with unit displacement vectors $\Delta(\text{UP}) = (-1, 0)$, $\Delta(\text{DOWN}) = (+1, 0)$, $\Delta(\text{LEFT}) = (0, -1)$, $\Delta(\text{RIGHT}) = (0, +1)$, and health points $hp_i \in \{0, \dots, 6\}$ (**Initial HP = 6**).
-- **Bases ($B_1, B_2$):** Each command base $B_i = (r_{B_i}, c_{B_i}, hp_{B_i})$ is stationary at $(r_{B_i}, c_{B_i})$ with health points $hp_{B_i} \in \{0, \dots, 9\}$ (**Initial HP = 9**).
-- **Destructible Walls ($\mathcal{W}$):** A finite map $\mathcal{W}: (r, c) \mapsto hp_w \in \{1, 2, 3\}$ representing intact or damaged brick wall cells (**Initial HP = 3**). When $hp_w$ reaches $0$, the wall is removed from $\mathcal{W}$.
-- **Active Bullets ($\mathcal{B}$):** A list of in-flight projectiles $b = (\text{owner}, r_b, c_b, d_b)$, each travelling in direction $d_b$ at a speed of **$v_b = 3$ cells per game cycle**.
-- **Active Player ($p_{\text{curr}} \in \{1, 2\}$):** Indicates whose turn it is to act ($\text{Player}(s) = p_{\text{curr}}$).
-- **Turn Counter ($t \in \mathbb{N}_0$):** Number of game cycles elapsed.
+The assignment uses “game cycle” for the turn update. Here one cycle is one ply, which allows alternating MAX and MIN decisions. Two plies give one action to each player.
 
-#### Predefined Entity Health & Damage Table
-| Entity | Initial HP | Damage per Hit | Destroyed Condition |
-| :--- | :---: | :---: | :---: |
-| **Tank** ($T_1, T_2$) | $6$ | $1$ | $hp_{T_i} \le 0$ |
-| **Base** ($B_1, B_2$) | $9$ | $1$ | $hp_{B_i} \le 0$ |
-| **Wall** ($w \in \mathcal{W}$) | $3$ | $1$ | $hp_w \le 0$ |
+1. Apply one of `MOVE_UP`, `MOVE_DOWN`, `MOVE_LEFT`, `MOVE_RIGHT`, `FIRE`, or `STAY` to the current tank. Movement sets the facing and attempts one cell. A boundary, brick, live tank or live base blocks the attempted move and the new facing remains. FIRE starts a bullet at the tank's cell in its current direction. STAY leaves position and orientation unchanged.
+2. Advance all bullets, including a fresh shot, one cell at a time for up to three microsteps. Remove shots that leave the board. A shot entering a brick, live tank or live base applies one damage and stops. This includes friendly entities. Bullets pass each other. All shots arriving in the same microstep encounter the blockers present at its start, so destroying a wall does not let another shot through it at that instant. Remove destroyed walls before the next microstep. Evaluate destruction after each microstep and skip further microsteps once a side loses its tank or base.
+3. Count the completed ply and pass control to the other player. For example, on an empty ray a shot travels from row 8 to 5 during the firing ply and from 5 to 2 during the opponent's next ply.
 
----
+The six commands are available at every live state. Collision uses destinations after the active tank's action. It resolves projectiles together at each microstep. If both sides lose an entity during the same microstep, the game draws. Destroying only one side's tank or base wins immediately for the other side.
 
-### 1.2 Players ($\text{Players}$)
-- **Player 1 ($\text{MAX}$):** Controls Tank $T_1$ and defends Base $B_1$; seeks to **maximize** the root utility $U(s)$.
-- **Player 2 ($\text{MIN}$):** Controls Tank $T_2$ and defends Base $B_2$; seeks to **minimize** $U(s)$ (equivalently maximizing $U_2(s) = -U(s)$).
+Tournaments can set a common administrative horizon `h`. At `t ≥ h` with both sides still operational, the result is a draw independent of remaining HP. A destruction on the final allowed ply takes precedence. Search sees the same limit as both competitors.
 
----
+## Utility and search
 
-### 1.3 Actions ($\text{Actions}(s)$)
-At any non-terminal state $s$, the active tank $T_p$ ($p = \text{Player}(s)$) has **06 discrete actions**:
+Let `m(t) = 9000 + 1000 / (1 + t)`, where `t` is the completed ply when play ends. The terminal utility for Player 1 is `U₁(s) = m(t)` for a Player 1 win, `−m(t)` for a Player 2 win and zero for a draw. `U₂(s) = −U₁(s)`. Within wins the search prefers earlier victory. Within unavoidable losses it prefers to survive longer. Every terminal win has a larger magnitude than any nonterminal estimate.
 
-$$\mathcal{A} = \{ \texttt{MOVE\_UP}, \texttt{MOVE\_DOWN}, \texttt{MOVE\_LEFT}, \texttt{MOVE\_RIGHT}, \texttt{FIRE}, \texttt{STAY} \}$$
+For `d` remaining plies the search uses this recurrence:
 
-- **Directional Movement ($\texttt{MOVE\_}d$):** Sets the tank's facing direction $d_p \leftarrow d$ and attempts to advance 1 cell to $(r', c') = (r_p, c_p) + \Delta(d)$. If $(r', c')$ is within bounds and unoccupied by any wall, base, or alive tank, $(r_p, c_p) \leftarrow (r', c')$; otherwise the tank rotates in place.
-- **Fire ($\texttt{FIRE}$):** Spawns a bullet $b = (p, r_p, c_p, d_p)$ facing the tank's current direction $d_p$ (subject to the active bullet limit).
-- **Stay ($\texttt{STAY}$):** The tank remains at $(r_p, c_p)$ with unchanged facing $d_p$.
+```text
+V(s,d) = U₁(s)                          if s is terminal
+       = cutoff(s)                      if d = 0 and s is live
+       = maxₐ V(Result(s,a),d−1)         if Player 1 acts
+       = minₐ V(Result(s,a),d−1)         if Player 2 acts
+```
 
----
+All four presets use the same legal tree. Plain Minimax explores it to the chosen depth or an earlier terminal state. Classic Minimax and classic Alpha-Beta use a neutral cutoff of zero on unresolved leaves. They therefore recognize wins and losses within the horizon but have no positional estimate beyond it. Heuristic Minimax and heuristic Alpha-Beta use the tactical estimate below. Alpha-Beta eliminates siblings whose value cannot improve the decision within the current search window. It preserves the fixed-depth value. At the root every search resolves equal values by action enumeration order: UP, DOWN, LEFT, RIGHT, FIRE, STAY.
 
-### 1.4 Transition Function ($s' = \text{Result}(s, a)$)
-Each game cycle updates state $s$ to $s'$ deterministically in three sequential stages:
+| Configuration | Nonterminal cutoff | Alpha-Beta |
+|---|---|---|
+| `minimax` | 0 | Off |
+| `alphabeta` | 0 | On |
+| `heuristic_minimax` | Tactical | Off |
+| `heuristic_alphabeta` | Tactical | On |
 
-1. **Tank Action Stage:** Apply $a \in \mathcal{A}$ to the active tank $T_p$.
-2. **Cell-by-Cell Bullet Propagation Stage (Speed = 3 cells/cycle):**
-   All active bullets $b \in \mathcal{B}$ advance up to $3$ cells via $3$ sequential micro-steps $k \in \{1, 2, 3\}$. In each micro-step $k$:
-   - Each surviving bullet advances one cell: $(r_b, c_b) \leftarrow (r_b, c_b) + \Delta(d_b)$.
-   - **Immediate Collision Check (after every 1-cell movement):**
-     - **Bullet-on-Bullet Clash:** Two opposing bullets entering the same cell or swapping cells head-on cancel each other immediately.
-     - **Boundary / Steel Wall:** If $(r_b, c_b)$ is outside $[0, H) \times [0, W)$ or hits an indestructible steel tile, $b$ is removed immediately.
-     - **Destructible Wall ($(r_b, c_b) \in \mathcal{W}$):** Decrements wall HP by $1$ ($\mathcal{W}[(r_b, c_b)] \leftarrow \mathcal{W}[(r_b, c_b)] - 1$, deleting the wall if $\le 0$). The bullet **stops immediately** and is removed from $\mathcal{B}$.
-     - **Base Collision ($(r_b, c_b) = (r_{B_j}, c_{B_j})$):** Decrements $hp_{B_j} \leftarrow \max(0, hp_{B_j} - 1)$. The bullet **stops immediately**.
-     - **Tank Collision ($(r_b, c_b) = (r_{T_j}, c_{T_j}), j \neq \text{owner}$):** Decrements $hp_{T_j} \leftarrow \max(0, hp_{T_j} - 1)$. The bullet **stops immediately**.
-   - If a terminal condition is triggered during micro-step $k$, bullet propagation halts immediately.
-3. **Turn Handover:** $t \leftarrow t + 1$ and $p_{\text{curr}} \leftarrow 3 - p_{\text{curr}}$.
+The separate optimized preset adds tactical ordering below the root and a transposition table. The table keys by complete board, turn, any cap and exact remaining depth. Exact entries can return their values. Lower bounds can cut off only when they reach beta, and upper bounds only when they reach alpha. Entries that cannot resolve the window can supply ordering hints. The table is cleared between decisions. The optimized preset uses the same evaluator and chooses the same fixed-depth action as heuristic Minimax under the common tie policy.
 
----
+The optional time budget checks before root expansion, at bounded intervals inside the search and before accepting a completed result. Iterative deepening retains the last completed result. When no depth completes, the fallback is STAY and the root estimate. Benchmark decisions use complete fixed depths without a time budget.
 
-### 1.5 Terminal States ($\text{Terminal-Test}(s)$)
-The game ends immediately when either a **base** or a **tank** is destroyed (or when a maximum turn horizon $T_{\max}$ is reached):
+## Tactical estimate
 
-$$\text{Terminal-Test}(s) \iff (hp_{T_1} \le 0) \lor (hp_{B_1} \le 0) \lor (hp_{T_2} \le 0) \lor (hp_{B_2} \le 0) \lor (t \ge T_{\max})$$
+Let `D(x,y)` denote Manhattan distance. For a live position the search evaluates
 
-- **Player 1 ($\text{MAX}$) wins** if $(hp_{T_2} \le 0 \lor hp_{B_2} \le 0)$ while $(hp_{T_1} > 0 \land hp_{B_1} > 0)$.
-- **Player 2 ($\text{MIN}$) wins** if $(hp_{T_1} \le 0 \lor hp_{B_1} \le 0)$ while $(hp_{T_2} > 0 \land hp_{B_2} > 0)$.
+```text
+clip(240 × (T₁.hp − T₂.hp) + 220 × (B₁.hp − B₂.hp)
+     + offense₁ − offense₂ + projectile_pressure, −5000, 5000)
+```
 
----
+Each side’s offense combines base approach `−9D(Tᵢ,Bⱼ) − 11 min(|Δr|, |Δc|)` and two cardinal lanes, one to the opposing base and one to the opposing tank. A non-aligned target or an intervening tank/base has lane value zero. Otherwise the lane value is `w × a / (1 + 0.10d + 0.60b)`, where `w = 48` for a base or `20` for a tank, `a = 1.8` when the tank is aimed at the target and 1 otherwise, `d` is distance, and `b` is intervening brick HP. An aimed, open target within three cells for the player to act adds 60, plus 630 if the target has 1 HP.
 
-### 1.6 Zero-Sum Utility Function ($U(s)$)
-For any terminal state $s$, the utility function $U(s) = U(s, \text{MAX})$ satisfies the strict zero-sum property $U(s, \text{MAX}) + U(s, \text{MIN}) = 0$:
+Projectile pressure traces at most six cells per bullet. On the current board, the first brick or occupied cell ends the hit forecast. Rays passing through the active tank also contribute to its legal-movement danger map because that tank can vacate the cell. For immediate impacts (cells 1–3), base damage is valued at 130 per applicable hit, unavoidable tank damage at 145, and avoidable tank pressure at 38. Projected lethal immediate damage to a base or an unavoidable tank adds 630. The dodge calculation compares staying with each vacant neighbor and uses the smallest projected incoming count. For cells 4–6 the first base or tank impact adds half of 130 or 38 respectively. Impacts on Player 2's entities contribute positively, and those on Player 1's negatively. A projected wall breach is valued for the shooter at −12 within distance two of its own base, +20 within distance two of the opposing base, or +3 elsewhere, with a half weight for cells 4–6. The hit forecasts approximate future positioning. Only the transition engine and recursive search resolve actual damage, moving blockers and early termination.
 
-$$U(s) = \begin{cases} +10000 - t, & \text{if Player 1 (MAX) wins (rewards faster victory)} \\ -10000 + t, & \text{if Player 2 (MIN) wins (prefers delaying defeat)} \\ 0, & \text{if mutual destruction or turn-limit draw} \end{cases}$$
-
----
-
-## 2. Adversarial Search Algorithms for Tank Control
-
-### 2.1 Minimax Search
-Standard depth-limited Minimax computes the recursive minimax value by exploring all $|\mathcal{A}| = 6$ actions down to depth $d$:
-
-$$\text{Minimax}(s, d) = \begin{cases} U(s), & \text{if } \text{Terminal-Test}(s) \\ \text{Eval}_{\text{basic}}(s), & \text{if } d = 0 \\ \max_{a \in \mathcal{A}} \text{Minimax}(\text{Result}(s, a), d-1), & \text{if } \text{Player}(s) = \text{MAX} \\ \min_{a \in \mathcal{A}} \text{Minimax}(\text{Result}(s, a), d-1), & \text{if } \text{Player}(s) = \text{MIN} \end{cases}$$
-
-- **Limitation:** Explores $O(b^d) = O(6^d)$ states per decision AND relies on $\text{Eval}_{\text{basic}}(s) = 100(hp_{T_1} - hp_{T_2}) + 100(hp_{B_1} - hp_{B_2})$ at non-terminal cutoffs, which is blind to spatial positioning, aiming, and bullets that are more than $d$ turns away from impact.
-
-### 2.2 Alpha-Beta Pruning
-Maintains bounds $[\alpha, \beta]$ along the search path:
-- $\alpha$: highest value $\text{MAX}$ is guaranteed so far along the path.
-- $\beta$: lowest value $\text{MIN}$ is guaranteed so far along the path.
-- Whenever $\beta \le \alpha$, the remaining sibling actions at that node cannot influence the root decision and are **pruned** immediately.
-- **Exactness Guarantee:** Alpha-Beta returns the **exact same minimax value** as unpruned Minimax while reducing the effective branching factor from $O(b^d)$ toward $O(b^{d/2})$ under good move ordering.
-
-### 2.3 Heuristic Minimax Search ($\text{Eval}_{\text{tactical}}(s)$)
-Replaces the horizon-blind cutoff value with a domain-specific **Zero-Sum Tactical Evaluation Function** (`TacticalHeuristicEvaluator`):
-
-$$\text{Eval}_{\text{tactical}}(s) = \sum_{k=1}^{6} w_k \cdot \bigl( f_k(s, \text{MAX}) - f_k(s, \text{MIN}) \bigr)$$
-
-1. **Tank Health Differential ($w_1 = 220$):** $220 \cdot (hp_{T_1} - hp_{T_2})$.
-2. **Base Health Differential ($w_2 = 200$):** $200 \cdot (hp_{B_1} - hp_{B_2})$.
-3. **Speed-3 Bullet Trajectory Threat & Wall-Breach Raycast ($w_3 = 420 / 260 / 45$):** Traces each active bullet up to 2 cycles ($6$ cells) cell-by-cell; heavily penalizes standing in an incoming bullet's path (forcing early evasion) and rewards bullets on course to hit the enemy tank, base, or base shield walls.
-4. **Cardinal Line-of-Fire & Aim Alignment ($w_4 = 85 / 75 / 35$):** Rewards sharing a row or column with the enemy tank or base discounted by intervening brick wall HP $\frac{w_4}{1 + 0.8 \cdot \text{HP}_{\text{wall}}}$, plus a $+35$ bonus when already facing the target.
-5. **Offensive Base Approach & Axis Alignment ($w_5 = 9 / 12$):** Penalizes Manhattan distance to the enemy base ($-9 \cdot d_{\text{Manhattan}}$) and cardinal-axis offset ($-12 \cdot \min(|\Delta r|, |\Delta c|)$) so the tank actively maneuvers into firing lanes.
-6. **Base Shield Wall Integrity ($w_6 = 14$):** Rewards intact brick walls surrounding the friendly base relative to the enemy base.
-
-### 2.4 Real-Time Search Optimizations (Configuration 4)
-To ensure real-time 60 FPS operation in PyGame, **Heuristic Minimax with Alpha-Beta Pruning** incorporates four synergistic software & algorithmic optimizations:
-1. **Tactical Move Ordering (`MoveOrderer`):** Orders the 6 candidate actions before expanding children (1st: Transposition Table best move; 2nd: evasive moves when in a bullet's trajectory; 3rd: aligned `FIRE`; 4th: advancing moves; 5th: `STAY` / blocked moves). Examining the strongest move first maximizes early $\beta \le \alpha$ cutoffs.
-2. **Transposition Table (`TranspositionTable`):** Caches evaluated `(state_key, depth, score, bound_flag, best_action)` entries to avoid re-expanding identical grid configurations reached via different move orders.
-3. **Redundant Action Filtering:** When a tank already has an active bullet in flight, `FIRE` is identical to `STAY`; similarly, moving into an adjacent wall/boundary when already facing that direction is identical to `STAY`. Filtering these redundant branches reduces branching factor without losing any distinct successor states.
-4. **Fast Struct Cloning (`GameState.clone`):** Replaces generic `copy.deepcopy` (~25 $\mu$s/state) with a custom slot-based `.clone()` (~1.5 $\mu$s/state), yielding a **>15$\times$ speedup** in state expansion.
-
----
-
-## 3. Experimental Comparison of the 4 Configurations (Requirement 2 — 1.5 Points)
-
-All experiments were executed under identical scenarios and depths via `python task2_tank_battle/main.py benchmark` and `python task2_tank_battle/main.py tournament`. Raw CSV outputs and plots are stored in [`task2_tank_battle/results/`](../results/).
-
-### 3.1 Search Space & Runtime Comparison Across Depths ($d = 1 \dots 4$)
-
-| Scenario | Depth $d$ | 1. Minimax (States / ms) | 2. Alpha-Beta (States / ms) | 3. Heuristic Minimax (States / ms) | 4. Heuristic + Alpha-Beta (States / ms) | Config 4 State Reduction |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Endgame Duel** | 2 | 36 / 0.41 ms | 21 / 0.24 ms | 36 / 0.88 ms | **11 / 0.42 ms** | **69.4%** |
-| **Endgame Duel** | 3 | 204 / 2.67 ms | 69 / 0.74 ms | 204 / 4.64 ms | **29 / 1.05 ms** | **85.8%** |
-| **Endgame Duel** | 4 | 1,164 / 12.73 ms | 201 / 2.30 ms | 1,164 / 22.89 ms | **42 / 1.56 ms** | **96.4%** |
-| **Bullet Dodge** | 3 | 90 / 1.15 ms | 30 / 0.41 ms | 90 / 1.84 ms | **36 / 1.01 ms** | **60.0%** |
-| **Bullet Dodge** | 4 | 522 / 5.74 ms | 98 / 1.10 ms | 522 / 10.57 ms | **120 / 3.54 ms** | **77.0%** |
-| **Open Skirmish** | 3 | 258 / 2.61 ms | 58 / 0.56 ms | 258 / 4.68 ms | **123 / 3.60 ms** | **52.3%** |
-| **Open Skirmish** | 4 | 1,554 / 15.67 ms | 129 / 1.22 ms | 1,554 / 28.19 ms | **286 / 7.88 ms** | **81.6%** |
-| **Standard Arena** | 3 | 258 / 2.79 ms | 58 / 0.84 ms | 258 / 5.07 ms | **82 / 2.33 ms** | **68.2%** |
-| **Standard Arena** | 4 | 1,554 / 17.12 ms | 129 / 1.28 ms | 1,554 / 28.42 ms | **204 / 6.55 ms** | **86.9%** |
-
-### 3.2 Head-to-Head Double Round-Robin Tournament ($d = 3$, Side-Swapped)
-
-Each configuration played **16 matches** across `skirmish` and `standard` arenas (playing both as Player 1 and Player 2 against every opponent, including the external student plugin):
-
-| Rank | Configuration | Games | Wins | Draws | Losses | Win Rate (%) | Avg HP Diff | Mean Time / Move | Mean States Explored |
-| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **1** | **4. Heuristic Minimax + Alpha-Beta** | 16 | **13** | 2 | 1 | **87.5%** | +2.56 | **2.94 ms** | **71.7** |
-| **2** | **3. Heuristic Minimax Search** | 16 | **9** | 2 | 5 | **62.5%** | +1.69 | 7.66 ms | 255.3 |
-| **3 (Tie)** | **2. Alpha-Beta Search** | 16 | 7 | 2 | 7 | **50.0%** | -0.25 | **1.33 ms** | **102.8** |
-| **3 (Tie)** | **1. Minimax Search** | 16 | 7 | 2 | 7 | **50.0%** | -0.25 | 3.13 ms | 254.6 |
-| 5 | `plugin:sample_student_agent` | 16 | 0 | 0 | 16 | 0.0% | -3.75 | 0.02 ms | 1.0 |
-
-### 3.3 Key Experimental Findings
-1. **Exactness & Speedup of Alpha-Beta Pruning (`Config 1 vs 2` and `Config 3 vs 4`):**
-   - At every depth $d \in \{1, 2, 3, 4\}$, Alpha-Beta returns the **exact same minimax evaluation score** as unpruned Minimax while reducing explored states by **60%–96.4%** at depth 4 and accelerating decision time from **22.89 ms down to 1.56 ms** (**14.7$\times$ speedup** on `endgame`).
-2. **Strategic Necessity of the Heuristic Evaluation Function (`Config 1/2 vs 3/4`):**
-   - In open/mid-game arenas (`skirmish`, `standard`), terminal states (destroying a 6-HP tank or 9-HP base) require at least 6–9 hits and lie far beyond a depth-3 or depth-4 horizon. Consequently, non-heuristic `Minimax` and `Alpha-Beta` see `score = 0.0` across all non-terminal leaves and wander aimlessly (**0 wins, 25.0% score**).
-   - Adding `TacticalHeuristicEvaluator` (`Config 3` & `Config 4`) guides the tank to align firing lanes, breach enemy base shield walls, and dodge speed-3 bullets, achieving an **87.5% tournament win rate** (winning **100%** of matches against non-heuristic agents).
-3. **Best Overall Real-Time Controller (`Config 4: Heuristic Minimax + Alpha-Beta`):**
-   - Matches `Heuristic Minimax`'s **87.5% win rate** while exploring **76.6% fewer states per move** (`59.9` vs `255.9`) and running in **1.94 ms per turn**, effortlessly supporting real-time 60 FPS PyGame gameplay.
+See the [controlled trials](../results/search_benchmark_trials.csv), the [results directory](../results/) and the [reproduction commands](../README.md) for measured performance. Node counts measure recursive calls, including repeated states and cache returns. Skipped siblings count direct children skipped at Alpha-Beta cutoffs. The percentage reduction compares calls with a matched unpruned evaluator at the same root and depth.

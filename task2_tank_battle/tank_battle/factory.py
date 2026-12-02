@@ -27,7 +27,7 @@ class SearchConfig:
 
 
 # ---------------------------------------------------------------------------
-# The 4 Core Configurations Required by Requirement 2 (+ Optimized Real-Time)
+# The four controlled benchmark configurations
 # ---------------------------------------------------------------------------
 FOUR_REQUIRED_CONFIGS: Dict[str, SearchConfig] = {
     "minimax": SearchConfig(
@@ -57,6 +57,16 @@ FOUR_REQUIRED_CONFIGS: Dict[str, SearchConfig] = {
         use_alpha_beta=True,
         use_heuristic=True,
         default_depth=3,
+    ),
+}
+
+SEARCH_CONFIGS = {
+    **FOUR_REQUIRED_CONFIGS,
+    "heuristic_alphabeta_optimized": SearchConfig(
+        key="heuristic_alphabeta_optimized",
+        display_name="Heuristic Alpha-Beta (optimized)",
+        use_alpha_beta=True,
+        use_heuristic=True,
         use_move_ordering=True,
         use_transposition_table=True,
     ),
@@ -75,12 +85,12 @@ def build_search_engine(
     use_iterative_deepening: Optional[bool] = None,
     time_limit_s: Optional[float] = None,
 ) -> AdversarialSearchEngine:
-    """Instantiate one of the 4 required search engines with optional overrides."""
-    if config_key not in FOUR_REQUIRED_CONFIGS:
+    """Build an engine from a named preset and optional search overrides."""
+    if config_key not in SEARCH_CONFIGS:
         raise ValueError(
-            f"Unknown search config '{config_key}'; choose from {list(FOUR_REQUIRED_CONFIGS)}"
+            f"Unknown search config '{config_key}'; choose from {list(SEARCH_CONFIGS)}"
         )
-    cfg = FOUR_REQUIRED_CONFIGS[config_key]
+    cfg = SEARCH_CONFIGS[config_key]
     d = depth if depth is not None else cfg.default_depth
     mo = use_move_ordering if use_move_ordering is not None else cfg.use_move_ordering
     tt = use_transposition_table if use_transposition_table is not None else cfg.use_transposition_table
@@ -111,7 +121,7 @@ def build_agent(
     """Build an agent from a configuration key, 'random', or 'plugin:<filename>' / path."""
     if spec == "random":
         return RandomAgent()
-    if spec in FOUR_REQUIRED_CONFIGS:
+    if spec in SEARCH_CONFIGS:
         return SearchAgent(build_search_engine(spec, depth=depth))
     if spec.startswith("plugin:"):
         discovered = PluginLoader.discover_directory(external_dir)

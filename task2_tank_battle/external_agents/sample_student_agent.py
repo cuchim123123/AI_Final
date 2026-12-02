@@ -9,13 +9,13 @@ AGENT_NAME = "GroupB_AggressorBot"
 
 
 class GroupBAggressorAgent:
-    """External student group agent using a tactical 2-ply lookahead + aggressive line-of-fire."""
+    """External student group agent using reactive dodging and cardinal firing alignment."""
 
     def __init__(self) -> None:
         self.name = AGENT_NAME
 
     def get_action(self, state) -> str:
-        """Accepts `state` (GameState clone) and returns an action name string."""
+        """Accepts `state` (independent GameState snapshot) and returns an action name string."""
         me = state.tanks[state.current_player]
         enemy_id = 2 if state.current_player == 1 else 1
         enemy_tank = state.tanks[enemy_id]

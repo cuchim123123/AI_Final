@@ -17,7 +17,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(
         description="Launch PyGame GUI for Task 2: Tank Battle Game"
     )
-    parser.add_argument("--p1", default="heuristic_alphabeta", help="Initial Player 1 controller")
+    parser.add_argument("--p1", default="heuristic_alphabeta_optimized", help="Initial Player 1 controller")
     parser.add_argument("--p2", default="alphabeta", help="Initial Player 2 controller")
     parser.add_argument("--map", default="standard", choices=list(MAPS.keys()))
     parser.add_argument("--depth", type=int, default=3, choices=[1, 2, 3, 4])
@@ -30,6 +30,7 @@ def main() -> None:
         initial_p2=args.p2,
         initial_map=args.map,
         initial_depth=args.depth,
+        defer_plugin_load=True,
     )
     app.run()
 

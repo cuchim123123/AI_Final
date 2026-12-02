@@ -1,6 +1,5 @@
-agent_spec,display_name,games,wins,draws,losses,win_rate_pct,avg_hp_diff,mean_move_time_ms,mean_nodes_explored
-heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,16,13,2,1,87.5,2.56,2.94,71.7
-heuristic_minimax,3. Heuristic Minimax Search,16,9,2,5,62.5,1.69,7.66,255.3
-minimax,1. Minimax Search,16,7,2,7,50.0,-0.25,3.13,254.6
-alphabeta,2. Alpha-Beta Search,16,7,2,7,50.0,-0.25,1.33,102.8
-plugin:sample_student_agent,plugin:sample_student_agent,16,0,0,16,0.0,-3.75,0.02,1.0
+agent_spec,display_name,games,wins,draws,losses,turn_limit_draws,mutual_destruction_draws,win_rate_pct,points_pct,mean_hp_difference,decisions,fallbacks,mean_move_time_ms,median_move_time_ms,p95_move_time_ms,mean_visited_calls
+heuristic_alphabeta,4. Heuristic Minimax + Alpha-Beta,18,13,4,1,4,0,72.22222222222223,83.33333333333333,6,464,0,3.6822202585755868,3.6803500006499235,5.871705001118243,98.75862068965517
+heuristic_minimax,3. Heuristic Minimax Search,18,13,4,1,4,0,72.22222222222223,83.33333333333333,6,464,0,9.261990732738923,8.760400001847302,13.576099997590056,254.43103448275863
+alphabeta,2. Alpha-Beta Search,18,0,6,12,6,0,0.0,16.666666666666668,-6,538,0,1.2095553902327083,0.9714999996504048,2.018319999842788,57.88289962825279
+minimax,1. Minimax Search,18,0,6,12,6,0,0.0,16.666666666666668,-6,538,0,4.8298518586949575,4.180150001047878,7.7037650013153325,249.76951672862452

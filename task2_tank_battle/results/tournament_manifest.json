@@ -1,0 +1,34 @@
+{
+  "architecture": "AMD64",
+  "base_commit": "eb2abf3658b26410022d0be78ade1e219b904fc8",
+  "cpu": "AMD Ryzen 7 5800H with Radeon Graphics",
+  "generated_utc": "2026-12-02T17:00:41+00:00",
+  "logical_cores": 16,
+  "packages": {
+    "matplotlib": "3.9.4",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "pygame": "2.6.1"
+  },
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "settings": {
+    "agent_specs": [
+      "minimax",
+      "alphabeta",
+      "heuristic_minimax",
+      "heuristic_alphabeta"
+    ],
+    "at_turn_limit": "draw if every tank and base remains operational",
+    "depth": 3,
+    "experiment": "one game per ordered pair per map",
+    "maps": [
+      "skirmish",
+      "standard",
+      "fortress"
+    ],
+    "max_turns": 100,
+    "time_scope": "snapshot clone and controller decision, excluding transition and rendering"
+  },
+  "source_sha256": "2ac4f758819f927c92c9ed113d3a38f2cd56e8c1013a73610ace41dae0370295"
+}

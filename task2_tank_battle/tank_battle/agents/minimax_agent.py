@@ -1,4 +1,4 @@
-"""Adversarial Search Agent wrapping AdversarialSearchEngine."""
+"""Match controller backed by the same search policy used in benchmarks."""
 from __future__ import annotations
 
 from ..core.state import GameState
@@ -8,20 +8,12 @@ from .base import BaseAgent
 
 
 class SearchAgent(BaseAgent):
-    """Tank controller driven by Minimax / Alpha-Beta / Heuristic Search."""
+    """Evaluate the current board without carrying scores or history across turns."""
 
     def __init__(self, engine: AdversarialSearchEngine) -> None:
         super().__init__(name=engine.name)
         self.engine = engine
 
     def get_action(self, state: GameState) -> Action:
-        key = AdversarialSearchEngine.progress_key(state, state.current_player)
-        self.engine.position_history[key] = self.engine.position_history.get(key, 0) + 1
-        metrics = self.engine.search(state)
-        self.last_metrics = metrics
-        return metrics.chosen_action
-
-    def reset(self) -> None:
-        super().reset()
-        self.engine.tt.clear()
-        self.engine.position_history.clear()
+        self.last_metrics = self.engine.search(state)
+        return self.last_metrics.chosen_action

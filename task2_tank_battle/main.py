@@ -1,228 +1,164 @@
-"""CLI entry point for Task 2: Adversarial Search — Tank Battle Game."""
+"""Run a console match or Task 2's reproducible experiments."""
 from __future__ import annotations
 
 import argparse
-import os
-import sys
-
-# Ensure task2_tank_battle is on sys.path when invoked from root or subfolder
-THIS_DIR = os.path.dirname(os.path.abspath(__file__))
-if THIS_DIR not in sys.path:
-    sys.path.insert(0, THIS_DIR)
+from dataclasses import asdict
+from pathlib import Path
 
 from tank_battle.agents.plugin_loader import PluginLoader
 from tank_battle.core.maps import MAPS
-from tank_battle.core.rules import TransitionEngine
-from tank_battle.experiments.benchmark_runner import SearchBenchmark, TournamentRunner
-from tank_battle.experiments.plotting import plot_search_benchmarks, plot_tournament_summary
-from tank_battle.experiments.scenarios import BENCHMARK_SCENARIOS
+from tank_battle.core.state import GameState
 from tank_battle.factory import FOUR_REQUIRED_CONFIGS, build_agent
+from tank_battle.match import MatchSession
+
+TASK_DIR = Path(__file__).resolve().parent
+EXTERNAL_DIR = TASK_DIR / "external_agents"
+RESULTS_DIR = TASK_DIR / "results"
 
 
-def render_ascii_board(state) -> str:
-    """Render an ASCII representation of the Tank Battle arena for terminal display."""
-    grid = [[" ." for _ in range(state.width)] for _ in range(state.height)]
-    for (r, c), hp in state.walls.items():
-        grid[r][c] = f"W{hp}"
-    for pid, base in state.bases.items():
-        if base.is_alive:
-            grid[base.row][base.col] = f"B{pid}"
-        else:
-            grid[base.row][base.col] = "XX"
-    for b in state.bullets:
-        if 0 <= b.row < state.height and 0 <= b.col < state.width:
-            grid[b.row][b.col] = " *"
-    for pid, tank in state.tanks.items():
-        if tank.is_alive:
-            grid[tank.row][tank.col] = f"T{pid}"
-        else:
-            grid[tank.row][tank.col] = "!!"
-
-    lines = ["   " + " ".join(f"{c:2d}" for c in range(state.width))]
-    for r in range(state.height):
-        lines.append(f"{r:2d} " + " ".join(grid[r]))
+def render_ascii_board(state: GameState) -> str:
+    """Render the board, drawing tanks and bases above projectiles."""
+    board = [[" ." for _ in range(state.width)] for _ in range(state.height)]
+    for (row, col), hp in state.walls.items():
+        board[row][col] = f"W{hp}"
+    for bullet in state.bullets:
+        board[bullet.row][bullet.col] = " *"
+    for player, base in state.bases.items():
+        board[base.row][base.col] = f"B{player}" if base.is_alive else "XX"
+    for player, tank in state.tanks.items():
+        board[tank.row][tank.col] = f"T{player}" if tank.is_alive else "!!"
+    lines = ["   " + " ".join(f"{col:2d}" for col in range(state.width))]
+    lines.extend(f"{row:2d} " + " ".join(cells) for row, cells in enumerate(board))
     return "\n".join(lines)
 
 
 def cmd_demo(args: argparse.Namespace) -> None:
-    """Run a single head-to-head match in the terminal."""
-    ext_dir = os.path.join(THIS_DIR, "external_agents")
-    state = MAPS[args.map]()
-    agent1 = build_agent(args.p1, depth=args.depth, external_dir=ext_dir)
-    agent2 = build_agent(args.p2, depth=args.depth, external_dir=ext_dir)
-    agent1.reset()
-    agent2.reset()
-
-    print("=" * 72)
-    print(f"TANK BATTLE MATCH: P1 [{agent1.name}] vs P2 [{agent2.name}] on map '{args.map}'")
-    print("=" * 72)
-
-    while not state.is_terminal() and state.turn < args.max_turns:
-        pid = state.current_player
-        agent = agent1 if pid == 1 else agent2
-        action = agent.get_action(state.clone())
-        metrics = agent.last_metrics
-        state = TransitionEngine.apply_action(state, action)
-
-        if args.verbose or state.turn % 5 == 0 or state.is_terminal():
-            m_info = (
-                f"nodes={metrics.nodes_explored}, pruned={metrics.nodes_pruned}, "
-                f"t={metrics.elapsed_s * 1000:.1f}ms, score={metrics.score:.1f}"
-                if metrics
-                else "external/instant"
-            )
-            print(
-                f"[Turn {state.turn:02d}] P{pid} -> {action.value:<10} | "
-                f"T1 HP={state.tanks[1].hp} B1 HP={state.bases[1].hp} | "
-                f"T2 HP={state.tanks[2].hp} B2 HP={state.bases[2].hp} | ({m_info})"
-            )
-
-    print("\nFinal Arena State:")
-    print(render_ascii_board(state))
-    winner = state.get_winner()
-    print("-" * 72)
-    print(
-        f"Match Finished at Turn {state.turn} | Terminal Winner: {winner} | "
-        f"P1 (Tank={state.tanks[1].hp}, Base={state.bases[1].hp}) vs "
-        f"P2 (Tank={state.tanks[2].hp}, Base={state.bases[2].hp})"
-    )
+    match = MatchSession(MAPS[args.map](), max_turns=args.max_turns)
+    agents = {
+        slot: build_agent(spec, depth=args.depth, external_dir=str(EXTERNAL_DIR))
+        for slot, spec in ((1, args.p1), (2, args.p2))
+    }
+    for agent in agents.values():
+        agent.reset()
+    print(f"{args.map}: P1 {agents[1].name} vs P2 {agents[2].name}")
+    while match.outcome is None:
+        player = match.state.current_player
+        agent = agents[player]
+        action = agent.get_action(match.state.clone())
+        match.step(action)
+        state = match.state
+        if args.verbose or state.turn % 5 == 0 or match.outcome is not None:
+            metrics = agent.last_metrics
+            timing = f" ({metrics.elapsed_s * 1000:.1f} ms)" if metrics else ""
+            print(f"Ply {state.turn:3d} | P{player} {action.value}{timing}")
+    outcome = match.outcome
+    result = f"P{outcome.winner} wins" if outcome.winner else "Draw"
+    print(render_ascii_board(match.state))
+    print(f"{result} after {match.state.turn} plies ({outcome.reason}).")
 
 
 def cmd_benchmark(args: argparse.Namespace) -> None:
-    """Run Requirement 2 4-way search benchmark across depths and scenarios."""
-    out_dir = os.path.abspath(args.out)
-    csv_path = os.path.join(out_dir, "search_benchmark.csv")
+    from tank_battle.experiments.benchmark_runner import TACTICAL_ABLATION, SearchBenchmark
+    from tank_battle.experiments.metadata import write_manifest
+    from tank_battle.experiments.plotting import plot_ablation, plot_search_benchmarks
 
-    print("=" * 76)
-    print("RUNNING REQUIREMENT 2 SEARCH BENCHMARK (4 CONFIGURATIONS)")
-    print(f"Scenarios: {args.scenarios} | Depths: {args.depths} | Trials: {args.trials}")
-    print("=" * 76)
-
-    runner = SearchBenchmark(
-        scenarios=args.scenarios,
-        depths=args.depths,
-        trials=args.trials,
+    out = args.out.resolve()
+    runner = SearchBenchmark(args.scenarios, args.depths, args.trials, args.seed)
+    summary = runner.run(out / "search_benchmark.csv", out / "search_benchmark_trials.csv")
+    plot_search_benchmarks(summary, out)
+    ablation = SearchBenchmark(
+        args.scenarios, args.depths, args.trials, args.seed, variants=TACTICAL_ABLATION
     )
-    df = runner.run(output_csv=csv_path)
-    plots = plot_search_benchmarks(df, out_dir)
-
-    summary_cols = [
-        "scenario",
-        "config_name",
-        "depth",
-        "time_mean_ms",
-        "nodes_explored",
-        "nodes_pruned",
-        "state_reduction_vs_minimax",
-        "chosen_action",
-        "score",
-    ]
-    print("\nBenchmark Results Summary:")
-    print(df[summary_cols].to_string(index=False))
-    print(f"\nSaved CSV: {csv_path}")
-    for name, path in plots.items():
-        print(f"Saved Plot [{name}]: {path}")
+    ablation_summary = ablation.run(out / "search_ablation.csv", out / "search_ablation_trials.csv")
+    plot_ablation(ablation_summary, out)
+    write_manifest(out / "benchmark_manifest.json", {
+        "experiment": "fixed-depth factorial comparison and tactical ablation",
+        "scenarios": list(runner.scenarios),
+        "depths": list(runner.depths),
+        "trials": runner.trials,
+        "warmups_per_cell": 1,
+        "variant_order_seed": runner.seed,
+        "max_turns": None,
+        "history_policy": None,
+        "time_scope": "search invocation, excluding root clone and engine construction",
+        "variants": [asdict(variant) for variant in runner.variants],
+        "ablation_variants": [asdict(variant) for variant in ablation.variants],
+    })
+    print(f"Saved {len(summary)} comparison rows and {len(ablation_summary)} ablation rows to {out}.")
 
 
 def cmd_tournament(args: argparse.Namespace) -> None:
-    """Run head-to-head round-robin tournament across the 4 configurations (+ plugins)."""
-    out_dir = os.path.abspath(args.out)
-    ext_dir = os.path.join(THIS_DIR, "external_agents")
+    from tank_battle.experiments.metadata import write_manifest
+    from tank_battle.experiments.plotting import plot_tournament_summary
+    from tank_battle.experiments.tournament import TournamentRunner
 
-    specs = list(FOUR_REQUIRED_CONFIGS.keys())
+    out = args.out.resolve()
+    specs = list(FOUR_REQUIRED_CONFIGS)
+    if args.include_optimized:
+        specs.append("heuristic_alphabeta_optimized")
     if args.include_plugins:
-        discovered = PluginLoader.discover_directory(ext_dir)
-        specs.extend(sorted(discovered.keys()))
-
-    print("=" * 76)
-    print("RUNNING HEAD-TO-HEAD TANK BATTLE TOURNAMENT")
-    print(f"Agents: {specs} | Depth: {args.depth} | Maps: {args.maps}")
-    print("=" * 76)
-
-    runner = TournamentRunner(
-        agent_specs=specs,
-        depth=args.depth,
-        map_keys=args.maps,
-        max_turns=args.max_turns,
-        external_dir=ext_dir,
+        specs.extend(sorted(PluginLoader.discover_directory(str(EXTERNAL_DIR))))
+    runner = TournamentRunner(specs, args.depth, args.maps, args.max_turns, str(EXTERNAL_DIR))
+    matches, summary = runner.run_round_robin(
+        out / "tournament_matches.csv", out / "tournament_summary.csv", out / "tournament_turns.csv"
     )
-    matches_csv = os.path.join(out_dir, "tournament_matches.csv")
-    summary_csv = os.path.join(out_dir, "tournament_summary.csv")
-    matches_df, summary_df = runner.run_round_robin(
-        output_matches_csv=matches_csv,
-        output_summary_csv=summary_csv,
-    )
-    plot_path = plot_tournament_summary(summary_df, out_dir)
+    plot_tournament_summary(summary, out)
+    write_manifest(out / "tournament_manifest.json", {
+        "experiment": "one game per ordered pair per map",
+        "maps": list(runner.map_keys),
+        "agent_specs": list(runner.agent_specs),
+        "depth": runner.depth,
+        "max_turns": runner.max_turns,
+        "at_turn_limit": "draw if every tank and base remains operational",
+        "time_scope": "snapshot clone and controller decision, excluding transition and rendering",
+    })
+    print(summary[["display_name", "wins", "draws", "losses", "win_rate_pct", "points_pct"]].to_string(index=False))
+    print(f"Saved outcomes for {len(matches)} matches and per-turn records to {out}.")
 
-    print("\nTournament Standings:")
-    print(summary_df.to_string(index=False))
-    print(f"\nSaved Matches CSV: {matches_csv}")
-    print(f"Saved Summary CSV: {summary_csv}")
-    print(f"Saved Tournament Plot: {plot_path}")
+
+def positive_int(value: str) -> int:
+    parsed = int(value)
+    if parsed < 1:
+        raise argparse.ArgumentTypeError("Expected a positive integer")
+    return parsed
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(
-        description="Task 2: Adversarial Search — Tank Battle Game CLI"
-    )
-    sub = parser.add_subparsers(dest="command", required=True)
+    from tank_battle.experiments.scenarios import BENCHMARK_SCENARIOS
 
-    # demo
-    p_demo = sub.add_parser("demo", help="Play a single match in the terminal")
-    p_demo.add_argument("--p1", default="heuristic_alphabeta", help="Player 1 agent spec")
-    p_demo.add_argument("--p2", default="alphabeta", help="Player 2 agent spec")
-    p_demo.add_argument("--map", default="skirmish", choices=list(MAPS.keys()))
-    p_demo.add_argument("--depth", type=int, default=3)
-    p_demo.add_argument("--max-turns", type=int, default=60)
-    p_demo.add_argument("--verbose", action="store_true")
-    p_demo.set_defaults(func=cmd_demo)
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="command", required=True)
 
-    # benchmark
-    p_bench = sub.add_parser("benchmark", help="Run R2 4-configuration search benchmark")
-    p_bench.add_argument(
-        "--scenarios",
-        nargs="+",
-        default=["endgame", "dodge", "skirmish", "standard"],
-        choices=list(BENCHMARK_SCENARIOS.keys()),
-    )
-    p_bench.add_argument("--depths", nargs="+", type=int, default=[1, 2, 3, 4])
-    p_bench.add_argument("--trials", type=int, default=3)
-    p_bench.add_argument(
-        "--out",
-        default=os.path.join(THIS_DIR, "results"),
-        help="Directory to save CSVs and PNG plots",
-    )
-    p_bench.set_defaults(func=cmd_benchmark)
+    demo = commands.add_parser("demo", help="Play a match in the terminal")
+    demo.add_argument("--p1", default="heuristic_alphabeta_optimized", help="Player 1 controller")
+    demo.add_argument("--p2", default="alphabeta", help="Player 2 controller")
+    demo.add_argument("--map", default="skirmish", choices=MAPS)
+    demo.add_argument("--depth", type=positive_int, default=3)
+    demo.add_argument("--max-turns", type=positive_int, help="Optional draw cutoff in plies")
+    demo.add_argument("--verbose", action="store_true")
+    demo.set_defaults(func=cmd_demo)
 
-    # tournament
-    p_tour = sub.add_parser("tournament", help="Run round-robin tournament")
-    p_tour.add_argument("--depth", type=int, default=3)
-    p_tour.add_argument(
-        "--maps",
-        nargs="+",
-        default=["skirmish", "standard"],
-        choices=list(MAPS.keys()),
-    )
-    p_tour.add_argument("--max-turns", type=int, default=60)
-    p_tour.add_argument(
-        "--include-plugins",
-        action="store_true",
-        default=True,
-        help="Include external student plugins from external_agents/",
-    )
-    p_tour.add_argument(
-        "--out",
-        default=os.path.join(THIS_DIR, "results"),
-        help="Directory to save CSVs and PNG plots",
-    )
-    p_tour.set_defaults(func=cmd_tournament)
+    bench = commands.add_parser("benchmark", help="Run the four-way comparison and tactical ablation")
+    bench.add_argument("--scenarios", nargs="+", choices=BENCHMARK_SCENARIOS, default=list(BENCHMARK_SCENARIOS))
+    bench.add_argument("--depths", nargs="+", type=positive_int, default=[1, 2, 3, 4])
+    bench.add_argument("--trials", type=positive_int, default=7)
+    bench.add_argument("--seed", type=int, default=7307, help="Seed for interleaved configuration order")
+    bench.add_argument("--out", type=Path, default=RESULTS_DIR, help="Output directory")
+    bench.set_defaults(func=cmd_benchmark)
 
+    tournament = commands.add_parser("tournament", help="Run a seat-swapped round robin")
+    tournament.add_argument("--depth", type=positive_int, default=3)
+    tournament.add_argument("--maps", nargs="+", choices=MAPS, default=["skirmish", "standard", "fortress"])
+    tournament.add_argument("--max-turns", type=positive_int, default=100, help="Shared draw cutoff in plies")
+    tournament.add_argument("--include-plugins", action="store_true", help="Add discovered trusted student plugins")
+    tournament.add_argument("--include-optimized", action="store_true", help="Add the tuned Alpha-Beta preset")
+    tournament.add_argument("--out", type=Path, default=RESULTS_DIR, help="Output directory")
+    tournament.set_defaults(func=cmd_tournament)
     return parser
 
 
 def main() -> None:
-    parser = build_parser()
-    args = parser.parse_args()
+    args = build_parser().parse_args()
     args.func(args)
 
 

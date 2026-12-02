@@ -13,7 +13,9 @@ class MapBuilder:
 
     @staticmethod
     def standard_arena(width: int = 11, height: int = 11) -> GameState:
-        """Symmetric 11x11 Battle City arena with bases, shielding walls, and center cover."""
+        """Arena with bases, shielding walls and center cover."""
+        if width < 5 or height < 5:
+            raise ValueError("Standard and fortress maps require at least 5 columns and rows")
         mid_c = width // 2
         mid_r = height // 2
 
@@ -52,7 +54,9 @@ class MapBuilder:
 
     @staticmethod
     def open_skirmish(width: int = 9, height: int = 9) -> GameState:
-        """Compact 9x9 fast-action arena with light cover."""
+        """Compact arena with light cover."""
+        if width < 7 or height < 5:
+            raise ValueError("Skirmish requires at least 7 columns and 5 rows")
         mid_c = width // 2
         mid_r = height // 2
 
@@ -89,7 +93,7 @@ class MapBuilder:
 
     @staticmethod
     def endgame_duel() -> GameState:
-        """Close-quarters tactical scenario with low HP where terminal states are within 2-4 ply."""
+        """Close-quarters tactical scenario with low HP where the opening player has an immediate winning shot."""
         width, height = 7, 7
         base1 = Base(player_id=1, row=6, col=0, hp=2)
         base2 = Base(player_id=2, row=0, col=6, hp=2)

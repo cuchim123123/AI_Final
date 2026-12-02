@@ -1,111 +1,64 @@
-"""Tactical Move Ordering to maximize Alpha-Beta pruning efficiency."""
+"""Cheap interior move ordering for Alpha-Beta."""
 from __future__ import annotations
 
-from typing import List, Optional
+from collections.abc import Sequence
 
 from ..core.state import GameState
 from ..core.types import Action, BULLET_SPEED
+from .geometry import distance, ray_cells
 
 
 class MoveOrderer:
-    """Orders candidate actions from most promising to least promising.
+    """Prioritize forced hits and evasion without changing the legal actions."""
 
-    In Alpha-Beta Pruning, examining the best action first approaches the
-    theoretical optimal branching reduction O(b^(d/2)).
-    """
-
-    @classmethod
+    @staticmethod
     def order_actions(
-        cls,
-        state: GameState,
-        actions: List[Action],
-        tt_best_action: Optional[Action] = None,
-    ) -> List[Action]:
+        state: GameState, actions: Sequence[Action], tt_best_action: Action | None = None
+    ) -> list[Action]:
         player = state.current_player
         tank = state.tanks[player]
-        enemy_id = 2 if player == 1 else 1
-        enemy_tank = state.tanks[enemy_id]
-        enemy_base = state.bases[enemy_id]
+        enemy = state.tanks[3 - player]
+        base = state.bases[3 - player]
+        own_base = state.bases[player]
+        targets = {target.pos: target.hp for target in (enemy, base)}
+        danger = set()
+        for bullet in state.bullets:
+            for cell in ray_cells(state, bullet.pos, bullet.direction, BULLET_SPEED):
+                if cell in state.walls or cell in (base.pos, own_base.pos, enemy.pos):
+                    break
+                danger.add(cell)
 
-        in_bullet_danger = cls._is_in_bullet_path(state, tank.row, tank.col, player)
-        aligned_to_shoot = cls._is_aligned_to_shoot(
-            tank.row, tank.col, tank.direction, enemy_tank.pos, enemy_base.pos
-        )
+        shot_score = -20.0
+        for step, cell in enumerate(
+            ray_cells(state, tank.pos, tank.direction, 2 * BULLET_SPEED), start=1
+        ):
+            if cell in targets:
+                shot_score = (120.0 if step <= BULLET_SPEED else 45.0)
+                if step <= BULLET_SPEED and targets[cell] == 1:
+                    shot_score += 500.0
+                break
+            if cell == own_base.pos:
+                shot_score = -150.0
+                break
+            if cell in state.walls:
+                shot_score = 34.0 if distance(cell, base.pos) <= 2 else -5.0
+                break
 
-        def priority(act: Action) -> float:
-            # 1. Principal Variation / Transposition Table move always goes first
-            if tt_best_action is not None and act == tt_best_action:
-                return 1000.0
+        current_distance = distance(tank.pos, base.pos)
 
-            score = 0.0
-            if act == Action.FIRE:
-                if not state.can_fire(player):
-                    return -500.0
-                score += 180.0 if aligned_to_shoot else 40.0
-
-            elif act.direction is not None:
-                dr, dc = act.direction.delta
-                nr, nc = tank.row + dr, tank.col + dc
-                blocked = state.is_cell_blocked(nr, nc)
-
-                # If currently threatened by an enemy bullet, strongly prioritize stepping off-axis
-                if in_bullet_danger and not blocked:
-                    if not cls._is_in_bullet_path(state, nr, nc, player):
-                        score += 250.0
-
-                if not blocked:
-                    # Reward moving closer to enemy tank or enemy base
-                    old_d = min(
-                        abs(tank.row - enemy_tank.row) + abs(tank.col - enemy_tank.col),
-                        abs(tank.row - enemy_base.row) + abs(tank.col - enemy_base.col),
-                    )
-                    new_d = min(
-                        abs(nr - enemy_tank.row) + abs(nc - enemy_tank.col),
-                        abs(nr - enemy_base.row) + abs(nc - enemy_base.col),
-                    )
-                    score += 25.0 * (old_d - new_d)
-                    if nr == enemy_tank.row or nc == enemy_tank.col or nr == enemy_base.row or nc == enemy_base.col:
-                        score += 20.0
-                else:
-                    # Blocked move only rotates the tank
-                    if cls._is_aligned_to_shoot(
-                        tank.row, tank.col, act.direction, enemy_tank.pos, enemy_base.pos
-                    ):
-                        score += 35.0
-                    else:
-                        score -= 80.0
-
-            elif act == Action.STAY:
-                score -= 30.0 if not in_bullet_danger else -200.0
-
-            return score
+        def priority(action: Action) -> float:
+            if action == tt_best_action:
+                return 1_000.0
+            if action == Action.FIRE:
+                return shot_score
+            if action.direction is None:
+                return -35.0
+            row_step, col_step = action.direction.delta
+            target = (tank.row + row_step, tank.col + col_step)
+            if state.is_cell_blocked(*target):
+                return -25.0
+            evasive_bonus = 160.0 if tank.pos in danger and target not in danger else 0.0
+            danger_penalty = 80.0 if target in danger else 0.0
+            return 18.0 * (current_distance - distance(target, base.pos)) + evasive_bonus - danger_penalty
 
         return sorted(actions, key=priority, reverse=True)
-
-    @staticmethod
-    def _is_in_bullet_path(state: GameState, r: int, c: int, player_id: int) -> bool:
-        """True if an enemy bullet is heading toward (r, c) within 1-2 cycles."""
-        for b in state.bullets:
-            if b.owner_id == player_id:
-                continue
-            dr, dc = b.direction.delta
-            br, bc = b.row, b.col
-            for _ in range(2 * BULLET_SPEED):
-                br += dr
-                bc += dc
-                if not state.in_bounds(br, bc) or (br, bc) in state.walls or (br, bc) in state.steel_walls:
-                    break
-                if (br, bc) == (r, c):
-                    return True
-        return False
-
-    @staticmethod
-    def _is_aligned_to_shoot(r: int, c: int, direction, target1, target2) -> bool:
-        """True if ray from (r, c) in `direction` passes through `target1` or `target2`."""
-        dr, dc = direction.delta
-        for tr, tc in (target1, target2):
-            if dr != 0 and c == tc and (tr - r) * dr > 0:
-                return True
-            if dc != 0 and r == tr and (tc - c) * dc > 0:
-                return True
-        return False

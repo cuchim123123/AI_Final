@@ -1,0 +1,107 @@
+{
+  "architecture": "AMD64",
+  "base_commit": "eb2abf3658b26410022d0be78ade1e219b904fc8",
+  "cpu": "AMD Ryzen 7 5800H with Radeon Graphics",
+  "generated_utc": "2026-12-02T17:00:27+00:00",
+  "logical_cores": 16,
+  "packages": {
+    "matplotlib": "3.9.4",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "pygame": "2.6.1"
+  },
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "settings": {
+    "ablation_variants": [
+      {
+        "cache": false,
+        "config_key": "heuristic_minimax",
+        "key": "tactical_full",
+        "label": "Heuristic Minimax",
+        "ordering": false
+      },
+      {
+        "cache": false,
+        "config_key": "heuristic_alphabeta",
+        "key": "ab_only",
+        "label": "Alpha-Beta only",
+        "ordering": false
+      },
+      {
+        "cache": false,
+        "config_key": "heuristic_alphabeta",
+        "key": "ab_order",
+        "label": "Alpha-Beta + ordering",
+        "ordering": true
+      },
+      {
+        "cache": true,
+        "config_key": "heuristic_alphabeta",
+        "key": "ab_cache",
+        "label": "Alpha-Beta + cache",
+        "ordering": false
+      },
+      {
+        "cache": true,
+        "config_key": "heuristic_alphabeta",
+        "key": "ab_both",
+        "label": "Alpha-Beta + both",
+        "ordering": true
+      }
+    ],
+    "depths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "experiment": "fixed-depth factorial comparison and tactical ablation",
+    "history_policy": null,
+    "max_turns": null,
+    "scenarios": [
+      "endgame",
+      "dodge",
+      "delayed_dodge",
+      "duel_replay",
+      "skirmish",
+      "skirmish_reply",
+      "standard"
+    ],
+    "time_scope": "search invocation, excluding root clone and engine construction",
+    "trials": 7,
+    "variant_order_seed": 7307,
+    "variants": [
+      {
+        "cache": false,
+        "config_key": "minimax",
+        "key": "minimax",
+        "label": "1. Minimax Search",
+        "ordering": false
+      },
+      {
+        "cache": false,
+        "config_key": "alphabeta",
+        "key": "alphabeta",
+        "label": "2. Alpha-Beta Search",
+        "ordering": false
+      },
+      {
+        "cache": false,
+        "config_key": "heuristic_minimax",
+        "key": "heuristic_minimax",
+        "label": "3. Heuristic Minimax Search",
+        "ordering": false
+      },
+      {
+        "cache": false,
+        "config_key": "heuristic_alphabeta",
+        "key": "heuristic_alphabeta",
+        "label": "4. Heuristic Minimax + Alpha-Beta",
+        "ordering": false
+      }
+    ],
+    "warmups_per_cell": 1
+  },
+  "source_sha256": "2ac4f758819f927c92c9ed113d3a38f2cd56e8c1013a73610ace41dae0370295"
+}

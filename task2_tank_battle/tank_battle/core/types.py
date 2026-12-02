@@ -13,8 +13,8 @@ BASE_INITIAL_HP: int = 9
 WALL_INITIAL_HP: int = 3
 DAMAGE_PER_HIT: int = 1
 BULLET_SPEED: int = 3          # cells per game cycle (processed cell by cell)
-MAX_ACTIVE_BULLETS_PER_TANK: int = 1
-DEFAULT_MAX_TURNS: int = 200
+
+
 
 
 class Direction(Enum):
@@ -30,7 +30,7 @@ class Direction(Enum):
 
 
 class Action(Enum):
-    """The 06 discrete actions available to a tank entity each turn."""
+    """The six discrete commands available each turn."""
     MOVE_UP = "MOVE_UP"
     MOVE_DOWN = "MOVE_DOWN"
     MOVE_LEFT = "MOVE_LEFT"
