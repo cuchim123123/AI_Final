@@ -16,7 +16,6 @@ from .solvers.selectors import SELECTORS
 
 
 def _lookup(registry: dict, name: str, what: str):
-    """Instantiate registry[name] or fail with the list of valid names."""
     if name not in registry:
         raise ValueError(f"unknown {what} '{name}'; choose from {sorted(registry)}")
     return registry[name]()
@@ -31,11 +30,6 @@ def build_sat(encoding: str = "pairwise", column_alo: bool = False,
 
 @dataclass(frozen=True)
 class MinConflictsConfig:
-    """Declarative description of one Min-Conflicts variant.
-
-    Defaults describe the baseline: random start, random variable selection,
-    a single attempt (no restarts).
-    """
     selector: str = "random"
     initializer: str = "random"
     max_steps_factor: int = 100

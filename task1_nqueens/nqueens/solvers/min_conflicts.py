@@ -101,11 +101,6 @@ class MinConflictsSolver(Solver):
                  cancel_event: Optional[threading.Event] = None,
                  step_offset: int = 0,
                  restarts: int = 0) -> Tuple[bool, int, bool]:
-        """One Min-Conflicts run from the tracker's state.
-
-        Returns (solved, steps_used, cancelled). Stops as soon as there is no conflict,
-        `step_limit` repair steps have been made, or cancellation is triggered.
-        """
         n = tracker.n
         steps = 0
         while True:

@@ -15,20 +15,6 @@ from .base import Solver
 
 
 class SATSolver(Solver):
-    """Encodes N-Queens to CNF and solves it with Glucose3.
-
-    The AMO encoding is injected (Dependency Injection): the default
-    (`None` -> pairwise) is the baseline; pass `SequentialCounterAMO()` for
-    the optimised encoding.
-
-    Args:
-        amo: at-most-one encoding strategy.
-        column_alo: also add the (redundant) at-least-one-per-column clauses.
-        time_limit_s: if set, abort the SAT search after this many seconds and
-            report `solved=False` with `extra["timed_out"] = True`. `None`
-            (default) means no limit.
-    """
-
     def __init__(self, amo: Optional[AtMostOneEncoder] = None,
                  column_alo: bool = False,
                  time_limit_s: Optional[float] = None) -> None:
@@ -38,7 +24,7 @@ class SATSolver(Solver):
 
     def solve(self, n: int,
               cancel_event: Optional[threading.Event] = None) -> SolveResult:
-        # Clause construction is measured separately from the solver run.
+        # Clause construction is measured separately from the solver run btw.
         t0 = time.perf_counter()
         encoder = CNFEncoder(n, self.amo, self.column_alo)
         clauses = encoder.encode()

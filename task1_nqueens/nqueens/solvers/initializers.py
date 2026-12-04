@@ -28,12 +28,6 @@ class RandomInitializer(Initializer):
 
 
 class GreedyInitializer(Initializer):
-    """Optimisation: place columns left to right, each on a minimum-conflict row.
-
-    Each queen only considers queens already placed, so the start state has far
-    fewer conflicts than a random one and the local search has less to repair.
-    Costs O(N^2) once per start (O(N) per queen).
-    """
 
     name = "greedy"
 

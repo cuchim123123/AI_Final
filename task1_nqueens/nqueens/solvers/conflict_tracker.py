@@ -44,11 +44,8 @@ class ConflictTracker:
         self._update(c, r, +1)
 
     def conflicts_at(self, c: int, r: int) -> int:
-        """Number of other queens attacking square (r, c).
+        # Number of other queens attacking square (r, c).
 
-        If column c's own queen already sits on row r it is counted once in
-        each of the three counters, so subtract those 3 self-hits.
-        """
         cnt = (self._row_cnt[r] + self._diag_cnt[r - c + self.n - 1]
                + self._anti_cnt[r + c])
         return cnt - 3 if self.rows[c] == r else cnt

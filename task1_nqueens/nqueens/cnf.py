@@ -10,16 +10,6 @@ Clause = List[int]
 
 
 class CNFEncoder:
-    """Turns the discovered constraints into CNF clauses.
-
-    * ALO per row:   (X(r,0) v ... v X(r,N-1))
-    * AMO per line:  delegated to an injected `AtMostOneEncoder`
-                     (pairwise by default = baseline).
-    * optional ALO per column (redundant, helps propagation).
-
-    Board variables are numbered 1..N^2 (`var(r, c)`); any auxiliary variables
-    needed by the AMO encoding come after them.
-    """
 
     def __init__(self, n: int, amo: Optional[AtMostOneEncoder] = None,
                  column_alo: bool = False) -> None:

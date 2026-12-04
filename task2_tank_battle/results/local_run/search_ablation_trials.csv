@@ -1,0 +1,981 @@
+scenario,scenario_title,root_player,root_turn,config_key,config_name,use_alpha_beta,use_heuristic,use_move_ordering,use_transposition_table,depth,completed_depth,trial,trial_order,time_ms,visited_calls,skipped_siblings,tt_lookup_hits,tt_value_hits,chosen_action,score
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,1,1,0.1443000219296664,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,1,2,0.1317000132985413,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,1,3,0.12969999806955457,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,1,4,0.12779998360201716,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,1,5,0.1275000104214996,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,2,1,0.2136999974027276,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,2,2,0.17970000044442713,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,2,3,0.12859998969361186,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,2,4,0.12599999899975955,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,2,5,0.12680000509135425,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,3,1,0.16160000814124942,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,3,2,0.12969999806955457,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,3,3,0.14179997378960252,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,3,4,0.1289999927394092,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,3,5,0.1272000081371516,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,4,1,0.1407999952789396,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,4,2,0.12660000356845558,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,4,3,0.12749998131766915,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,4,4,0.1280000142287463,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,4,5,0.12579999747686088,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,5,1,0.12810001499019563,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,5,2,0.12689997674897313,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,5,3,0.129100022604689,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,5,4,0.12680000509135425,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,5,5,0.12579999747686088,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,6,1,0.12879999121651053,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,6,2,0.15700000221841037,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,6,3,0.12900002184323967,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,6,4,0.12680000509135425,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,6,5,0.12569999671541154,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,7,1,0.12620000052265823,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,7,2,0.12519999290816486,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,7,3,0.12390001211315393,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,7,4,0.14050002209842205,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,7,5,0.12450001668184996,6,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,1,1,0.8063999994192272,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,1,2,0.675299990689382,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,1,3,0.7347000064328313,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,1,4,0.7739999855402857,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,1,5,0.7052000146359205,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,2,1,0.7022999925538898,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,2,2,0.7536999764852226,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,2,3,0.7902999932412058,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,2,4,0.6134000141173601,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,2,5,0.6636000180151314,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,3,1,0.6537000008393079,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,3,2,0.7003000064287335,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,3,3,0.7857999880798161,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,3,4,0.735500012524426,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,3,5,0.6099999882280827,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,4,1,0.8209999941755086,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,4,2,0.7764000038150698,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,4,3,0.7366000209003687,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,4,4,0.614099990343675,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,4,5,0.6826000171713531,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,5,1,0.6262999959290028,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,5,2,0.6471000087913126,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,5,3,0.7173000194597989,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,5,4,0.7449999975506216,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,5,5,0.9704999974928796,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,6,1,0.9280000231228769,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,6,2,0.7125999836716801,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,6,3,0.7742999878246337,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,6,4,0.6642999942414463,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,6,5,0.6139000179246068,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,7,1,0.6199000054039061,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,7,2,0.6582000060006976,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,7,3,0.7031999994069338,36,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,7,4,0.7344000041484833,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,7,5,0.7788999937474728,31,5,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,1,1,2.002799999900162,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,1,2,3.739999985555187,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,1,3,1.8471000075805932,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,1,4,2.278300002217293,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,1,5,1.9444999925326556,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,2,1,4.220600007101893,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,2,2,1.8146000220440328,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,2,3,2.0037000067532063,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,2,4,2.205199998570606,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,2,5,1.945500000147149,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,3,1,2.188700018450618,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,3,2,2.465700003085658,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,3,3,4.750899999635294,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,3,4,1.7787999822758138,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,3,5,1.9616999779827893,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,4,1,3.674700012197718,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,4,2,2.1465000172611326,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,4,3,1.7680000164546072,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,4,4,1.9167000136803836,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,4,5,2.246999996714294,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,5,1,2.140800002962351,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,5,2,1.7859999788925052,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,5,3,1.9854000129271299,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,5,4,4.0136000025086105,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,5,5,2.453799999784678,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,6,1,1.875600020866841,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,6,2,2.0515999931376427,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,6,3,2.2345000179484487,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,6,4,1.979099994059652,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,6,5,3.876800008583814,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,7,1,2.3093000054359436,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,7,2,2.010399999562651,112,44,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,7,3,1.7921000253409147,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,7,4,1.997100014705211,75,69,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,7,5,4.03879999066703,204,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,1,1,20.81080002244562,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,1,2,10.352400015108287,237,207,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,1,3,7.113600004231557,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,1,4,5.494900018675253,213,177,9,9,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,1,5,6.8475000152830034,363,219,18,18,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,2,1,10.039100016001612,363,219,18,18,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,2,2,11.288999987300485,237,207,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,2,3,8.930400013923645,213,177,9,9,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,2,4,8.532299980288371,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,2,5,28.280400001676753,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,3,1,10.11189998826012,237,207,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,3,2,8.621800021501258,213,177,9,9,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,3,3,33.53760001482442,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,3,4,13.566600013291463,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,3,5,8.290699974168092,363,219,18,18,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,4,1,6.980400008615106,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,4,2,10.130000009667128,363,219,18,18,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,4,3,46.12199999974109,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,4,4,6.109399982960895,213,177,9,9,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,4,5,6.9426000118255615,237,207,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,5,1,9.73989997874014,237,207,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,5,2,30.191300000296906,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,5,3,9.586400003172457,363,219,18,18,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,5,4,7.204499997897074,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,5,5,8.532699983334169,213,177,9,9,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,6,1,8.285999996587634,237,207,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,6,2,20.88890000595711,1164,0,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,6,3,5.383199983043596,213,177,9,9,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,6,4,6.808799982536584,363,219,18,18,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,6,5,6.676500022877008,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,7,1,7.39920002524741,405,285,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,7,2,5.464699992444366,213,177,9,9,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,7,3,5.601100012427196,237,207,0,0,FIRE,9500.0
+endgame,Endgame duel,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,7,4,6.84059999184683,363,219,18,18,FIRE,9500.0
+endgame,Endgame duel,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,7,5,20.32760001020506,1164,0,0,0,FIRE,9500.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,1,1,0.14980000560171902,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,1,2,0.14749998808838427,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,1,3,0.1466000103391707,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,1,4,0.14720001490786672,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,1,5,0.14699998428113759,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,2,1,0.14720001490786672,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,2,2,0.1551999885123223,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,2,3,0.1480999926570803,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,2,4,0.1472999865654856,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,2,5,0.14790002023801208,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,3,1,0.14780001947656274,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,3,2,0.14579997514374554,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,3,3,0.14750001719221473,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,3,4,0.14689998351968825,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,3,5,0.14650000957772136,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,4,1,0.14570000348612666,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,4,2,0.1464999804738909,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,4,3,0.146100006531924,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,4,4,0.1514999894425273,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,4,5,0.1480999926570803,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,5,1,0.14719998580403626,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,5,2,0.14810002176091075,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,5,3,0.14559997362084687,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,5,4,0.14470002497546375,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,5,5,0.14470002497546375,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,6,1,0.14449999434873462,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,6,2,0.1446999958716333,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,6,3,0.14459999511018395,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,6,4,0.14300001203082502,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,6,5,0.1446999958716333,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,7,1,0.14699998428113759,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,7,2,0.15199999324977398,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,7,3,0.1441999920643866,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,7,4,0.1449999981559813,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,7,5,0.14560000272467732,6,0,0,0,MOVE_LEFT,-691.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,1,1,0.3671000013127923,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,1,2,0.41489998693577945,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,1,3,0.3992000129073858,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,1,4,0.3954000130761415,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,1,5,0.38270000368356705,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,2,1,0.37739999243058264,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,2,2,0.3813000221271068,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,2,3,0.40790002094581723,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,2,4,0.370699999621138,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,2,5,0.39229998947121203,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,3,1,0.39549998473376036,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,3,2,0.3800000122282654,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,3,3,0.4073000163771212,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,3,4,0.36849998286925256,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,3,5,0.378700002329424,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,4,1,0.394499977119267,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,4,2,0.41000000783242285,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,4,3,0.3782999992836267,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,4,4,0.38410001434385777,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,4,5,0.36440000985749066,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,5,1,0.3939000016544014,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,5,2,0.3805000160355121,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,5,3,0.40950000402517617,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,5,4,0.38330000825226307,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,5,5,0.36299999919719994,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,6,1,0.3632999723777175,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,6,2,0.38029998540878296,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,6,3,0.40950000402517617,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,6,4,0.4008999967481941,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,6,5,0.3758000093512237,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,7,1,0.37510000402107835,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,7,2,0.360800011549145,16,2,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,7,3,0.4034999874420464,18,0,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,7,4,0.388299988117069,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,7,5,0.39159998414106667,14,4,0,0,MOVE_LEFT,-729.4285714285713
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,1,1,0.906000001123175,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,1,2,0.9698000212665647,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,1,3,1.0352999961469322,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,1,4,0.82970000221394,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,1,5,1.6063000075519085,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,2,1,0.8886999858077615,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,2,2,0.970299995969981,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,2,3,1.0275999957229942,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,2,4,1.6076999891083688,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,2,5,0.9455999825149775,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,3,1,1.037000009091571,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,3,2,0.8783999946899712,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,3,3,0.9813000215217471,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,3,4,1.584600016940385,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,3,5,0.8056999940890819,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,4,1,0.7983999967109412,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,4,2,1.0047999967355281,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,4,3,0.9477999992668629,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,4,4,1.5533000114373863,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,4,5,0.8584000170230865,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,5,1,0.8663999906275421,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,5,2,0.9963999909814447,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,5,3,1.550400018459186,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,5,4,0.802200025646016,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,5,5,1.0235999943688512,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,6,1,0.943700026255101,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,6,2,1.0096000041812658,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,6,3,1.5586000226903707,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,6,4,0.8045000140555203,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,6,5,0.8536999812349677,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,7,1,0.96160001703538,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,7,2,0.9970000246539712,41,19,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,7,3,0.8669999951962382,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,7,4,0.8062999986577779,44,16,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,7,5,1.5605000080540776,90,0,0,0,MOVE_LEFT,-680.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,1,1,2.608499984489754,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,1,2,8.417500008363277,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,1,3,2.4111999955493957,128,76,6,6,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,1,4,2.5599000218790025,101,79,5,5,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,1,5,2.9759999888483435,116,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,2,1,2.7950000076089054,116,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,2,2,2.4760999949648976,128,76,6,6,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,2,3,8.535699977073818,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,2,4,3.334599983645603,101,79,5,5,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,2,5,3.480200015474111,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,3,1,8.891500008758157,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,3,2,2.803899988066405,116,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,3,3,2.5531999999657273,101,79,5,5,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,3,4,2.3845000250730664,128,76,6,6,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,3,5,2.506699995137751,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,4,1,8.487300015985966,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,4,2,2.7446000021882355,116,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,4,3,2.3744000063743442,128,76,6,6,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,4,4,2.5251000188291073,101,79,5,5,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,4,5,2.4879999982658774,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,5,1,2.73060001200065,116,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,5,2,2.540700021199882,128,76,6,6,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,5,3,2.5474000140093267,101,79,5,5,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,5,4,8.39909998467192,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,5,5,2.487299992935732,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,6,1,2.725099999224767,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,6,2,2.5403999898117036,101,79,5,5,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,6,3,2.3781000054441392,128,76,6,6,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,6,4,2.753799984930083,116,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,6,5,8.5384999983944,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,7,1,2.535099978558719,101,79,5,5,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,7,2,2.493799984222278,146,94,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,7,3,2.428599982522428,128,76,6,6,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,7,4,8.571500016842037,504,0,0,0,MOVE_LEFT,-700.0
+dodge,Immediate evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,7,5,2.740800002356991,116,94,0,0,MOVE_LEFT,-700.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,1,1,0.21699999342672527,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,1,2,0.21329999435693026,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,1,3,0.2145000034943223,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,1,4,0.21459997515194118,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,1,5,0.2161000156775117,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,2,1,0.22449999232776463,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,2,2,0.21639998885802925,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,2,3,0.21500000730156898,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,2,4,0.21410000044852495,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,2,5,0.21520000882446766,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,3,1,0.218400004087016,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,3,2,0.2161000156775117,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,3,3,0.21609998657368124,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,3,4,0.21699999342672527,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,3,5,0.22419999004341662,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,4,1,0.21659999038092792,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,4,2,0.21460000425577164,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,4,3,0.21520000882446766,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,4,4,0.21600001491606236,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,4,5,0.21739999647252262,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,5,1,0.218400004087016,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,5,2,0.21680002100765705,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,5,3,0.2148000057786703,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,5,4,0.22489999537356198,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,5,5,0.21689999266527593,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,6,1,0.21619998733513057,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,6,2,0.21470000501722097,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,6,3,0.215600011870265,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,6,4,0.21620001643896103,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,6,5,0.2142000012099743,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,7,1,0.21659999038092792,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,7,2,0.21749999723397195,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,7,3,0.3208999987691641,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,7,4,0.2232000115327537,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,7,5,0.21680002100765705,6,0,0,0,MOVE_LEFT,-1120.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,1,1,0.6352000054903328,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,1,2,0.7053999870549887,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,1,3,0.4644000146072358,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,1,4,0.6001000001560897,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,1,5,0.4974000039510429,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,2,1,0.6190999993123114,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,2,2,0.7128999859560281,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,2,3,0.4949999856762588,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,2,4,0.46359997941181064,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,2,5,0.6206000107340515,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,3,1,0.48030001926235855,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,3,2,0.49340000259689987,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,3,3,0.7003000064287335,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,3,4,0.6301999965216964,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,3,5,0.5914999928791076,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,4,1,0.7017999887466431,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,4,2,0.4597000079229474,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,4,3,0.5932999774813652,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,4,4,0.4932000010740012,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,4,5,0.9963999909814447,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,5,1,0.8221000025514513,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,5,2,0.49879998550750315,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,5,3,0.6270000012591481,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,5,4,0.47790000098757446,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,5,5,0.6186999962665141,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,6,1,0.627099972916767,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,6,2,0.48149999929592013,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,6,3,0.5922999989707023,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,6,4,0.4990000161342323,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,6,5,0.7272000075317919,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,7,1,0.7029999978840351,36,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,7,2,0.6196000031195581,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,7,3,0.46820001443848014,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,7,4,0.5977999826427549,21,15,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,7,5,0.5039999959990382,22,14,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,1,1,1.9360000151209533,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,1,2,1.1410000151954591,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,1,3,1.2365000147838145,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,1,4,1.148799987277016,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,1,5,1.2072999961674213,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,2,1,1.96460000006482,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,2,2,1.2183999933768064,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,2,3,1.1515000078361481,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,2,4,1.1266999936196953,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,2,5,1.3501000066753477,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,3,1,1.2085000053048134,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,3,2,1.1477000080049038,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,3,3,1.9146999984513968,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,3,4,1.2170000118203461,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,3,5,1.1211000091861933,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,4,1,1.1420999944675714,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,4,2,1.2234000023454428,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,4,3,1.9284000154584646,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,4,4,1.1916000221390277,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,4,5,1.1254999844823033,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,5,1,1.1378999915905297,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,5,2,1.2442999868653715,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,5,3,2.33499999740161,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,5,4,1.273999980185181,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,5,5,1.256999996257946,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,6,1,1.2682000233326107,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,6,2,1.1804999958258122,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,6,3,1.9617000070866197,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,6,4,1.138599996920675,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,6,5,1.2185000232420862,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,7,1,1.197999983560294,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,7,2,1.5839999832678586,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,7,3,2.291000011609867,108,0,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,7,4,1.1501999979373068,43,35,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,7,5,1.2331999896559864,62,22,0,0,MOVE_LEFT,-1088.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,1,1,9.628800005884841,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,1,2,3.2063999969977885,124,128,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,1,3,3.510299982735887,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,1,4,3.5736999998334795,114,108,5,5,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,1,5,3.572399989934638,192,132,7,7,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,2,1,3.198599995812401,124,128,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,2,2,3.192700009094551,114,108,5,5,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,2,3,9.596800024155527,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,2,4,3.398899978492409,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,2,5,3.5401000059209764,192,132,7,7,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,3,1,3.5683000169228762,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,3,2,3.072399995289743,114,108,5,5,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,3,3,3.158899984555319,124,128,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,3,4,9.225800022250041,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,3,5,3.471700008958578,192,132,7,7,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,4,1,3.0820999818388373,114,108,5,5,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,4,2,3.105000010691583,124,128,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,4,3,3.8437999901361763,192,132,7,7,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,4,4,3.4678999800235033,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,4,5,8.982100000139326,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,5,1,3.309299994725734,124,128,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,5,2,3.57070000609383,192,132,7,7,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,5,3,3.407400014111772,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,5,4,9.13570000557229,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,5,5,3.1451000249944627,114,108,5,5,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,6,1,3.4097000025212765,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,6,2,9.429099998669699,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,6,3,3.50989997969009,192,132,7,7,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,6,4,3.057299996726215,114,108,5,5,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,6,5,3.3067000040318817,124,128,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,7,1,3.5140000109095126,192,132,7,7,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,7,2,5.88629997218959,124,128,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,7,3,17.52159997704439,534,0,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,7,4,6.193399982294068,206,160,0,0,MOVE_LEFT,-1140.0
+delayed_dodge,Delayed evasion,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,7,5,6.618000013986602,114,108,5,5,MOVE_LEFT,-1140.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,1,1,0.19910000264644623,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,1,1,1,2,0.801300018792972,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,1,3,0.2154999820049852,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,1,1,1,4,0.18129998352378607,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,1,1,1,5,0.17529999604448676,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,1,1,2,1,0.17949999892152846,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,1,1,2,2,0.18809997709468007,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,1,1,2,3,0.19109999993816018,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,2,4,0.3837999829556793,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,2,5,0.2750999992713332,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,3,1,0.2769000129774213,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,1,1,3,2,0.30239997431635857,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,3,3,0.2243999915663153,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,1,1,3,4,0.21630001720041037,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,1,1,3,5,0.22870002430863678,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,1,1,4,1,0.311399984639138,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,4,2,0.2685000072233379,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,1,1,4,3,0.2567999763414264,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,1,1,4,4,0.23930001771077514,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,4,5,0.19940000493079424,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,1,1,5,1,0.2744999947026372,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,1,1,5,2,0.16379999578930438,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,5,3,0.1427999814040959,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,5,4,0.166199984960258,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,1,1,5,5,0.21040000137872994,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,1,1,6,1,0.2523000002838671,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,1,1,6,2,0.2415000053588301,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,1,1,6,3,0.3415000101085752,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,6,4,0.22560000070370734,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,6,5,0.2099999983329326,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,7,1,0.22690001060254872,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,1,1,7,2,0.17779998597688973,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,1,1,7,3,0.1731000083964318,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,1,1,7,4,0.1702000154182315,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,7,5,0.16799999866634607,6,0,0,0,MOVE_UP,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,2,2,1,1,1.541999983601272,16,20,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,1,2,0.7200000109151006,17,19,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,2,2,1,3,0.6088000081945211,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,2,2,1,4,1.435100013623014,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,1,5,0.929799978621304,17,25,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,2,2,2,1,0.5690999969374388,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,2,2,2,2,1.4730999828316271,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,2,3,0.6424000021070242,17,19,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,2,2,2,4,0.8567000040784478,16,20,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,2,5,0.9728000150062144,17,25,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,2,2,3,1,1.3658999814651906,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,3,2,0.6621000065933913,17,19,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,2,2,3,3,0.9474999969825149,16,20,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,3,4,1.1895000061485916,17,25,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,2,2,3,5,1.0723000159487128,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,2,2,4,1,1.49350002175197,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,4,2,0.9088999941013753,17,25,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,2,2,4,3,0.8922000124584883,16,20,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,4,4,0.541499990504235,17,19,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,2,2,4,5,0.49100001342594624,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,2,2,5,1,0.5486000154633075,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,2,2,5,2,0.7318999851122499,16,20,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,5,3,0.7868999964557588,17,19,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,5,4,0.8568000048398972,17,25,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,2,2,5,5,1.7272000259254128,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,2,2,6,1,0.8444999984931201,16,20,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,2,2,6,2,1.3117000053171068,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,6,3,0.5164000031072646,17,19,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,6,4,0.8163999882526696,17,25,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,2,2,6,5,0.8613000100012869,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,2,2,7,1,1.2669999850913882,42,0,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,2,2,7,2,1.657200016779825,18,24,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,2,2,7,3,0.8203000179491937,16,20,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,7,4,0.6992999988142401,17,19,1,1,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,7,5,0.9102000040002167,17,25,0,0,MOVE_UP,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,1,1,6.318300002021715,136,56,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,3,3,1,2,3.3426999871153384,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,1,3,2.6436999905854464,94,74,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,3,3,1,4,8.764799975324422,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,3,3,1,5,4.872099991189316,113,49,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,2,1,7.7680000104010105,136,56,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,3,3,2,2,3.3017999958246946,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,3,3,2,3,8.937300008255988,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,3,3,2,4,5.122100003063679,113,49,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,2,5,4.230699996696785,94,74,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,3,3,3,1,3.04909999249503,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,3,2,6.091800023568794,94,74,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,3,3,3,3,5.41230000089854,113,49,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,3,4,5.934300017543137,136,56,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,3,3,3,5,8.835700020426884,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,4,1,3.481100022327155,94,74,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,4,2,5.660299997543916,136,56,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,3,3,4,3,6.42569997580722,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,3,3,4,4,5.28340000892058,113,49,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,3,3,4,5,11.191300000064075,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,3,3,5,1,5.949899990810081,113,49,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,3,3,5,2,9.61700000334531,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,3,3,5,3,3.73359999503009,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,5,4,4.457000002730638,94,74,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,5,5,4.408500011777505,136,56,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,3,3,6,1,8.481600001687184,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,6,2,5.343400000128895,136,56,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,6,3,3.6575999984052032,94,74,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,3,3,6,4,4.481300013139844,113,49,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,3,3,6,5,1.7713999841362238,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,3,3,7,1,8.023600006708875,258,0,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,7,2,2.247299998998642,94,74,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,3,3,7,3,1.7013000033330172,101,79,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,3,3,7,4,4.023599991342053,113,49,1,1,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,7,5,3.296999988378957,136,56,0,0,FIRE,107.0
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,1,1,4.917000012937933,272,202,19,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,4,4,1,2,5.694999999832362,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,1,3,9.744900016812608,350,394,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,4,4,1,4,7.894100010162219,264,234,20,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,4,4,1,5,31.73429999151267,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,4,4,2,1,5.802400002721697,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,4,4,2,2,27.075399993918836,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,2,3,8.48669998231344,350,394,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,2,4,5.27449999935925,272,202,19,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,4,4,2,5,6.808499980252236,264,234,20,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,4,4,3,1,28.53129999130033,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,4,4,3,2,6.853099999716505,264,234,20,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,4,4,3,3,6.01240000105463,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,3,4,4.943600011756644,272,202,19,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,3,5,8.512100001098588,350,394,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,4,4,4,1,6.692800001474097,264,234,20,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,4,4,4,2,5.945400014752522,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,4,3,4.994799994165078,272,202,19,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,4,4,8.4023000090383,350,394,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,4,4,4,5,27.1608000039123,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,5,1,8.666800014907494,350,394,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,4,4,5,2,34.876299992902204,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,4,4,5,3,7.277800003066659,264,234,20,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,4,4,5,4,7.372199994279072,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,5,5,5.258499993942678,272,202,19,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,4,4,6,1,28.957700007595122,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,4,4,6,2,5.7416000054217875,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,4,4,6,3,7.320900011109188,264,234,20,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,6,4,5.053400003816932,272,202,19,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,6,5,8.695900003658608,350,394,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_only,Alpha-Beta only,True,True,False,False,4,4,7,1,5.9621999971568584,343,287,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,7,2,8.604600006947294,350,394,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,7,3,5.0088999851141125,272,202,19,19,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,tactical_full,Heuristic Minimax,False,True,False,False,4,4,7,4,26.618899981258437,1542,0,0,0,FIRE,92.45454545454547
+duel_replay,Replayed duel position,1,8,ab_both,Alpha-Beta + both,True,True,True,True,4,4,7,5,6.71760001569055,264,234,20,19,FIRE,92.45454545454547
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,1,1,0.10099998326040804,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,1,2,0.10010000551119447,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,1,3,0.0990999978967011,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,1,4,0.09849999332800508,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,1,5,0.10029997793026268,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,2,1,0.10229999315924942,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,2,2,0.10060000931844115,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,2,3,0.10010000551119447,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,2,4,0.1002000062726438,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,2,5,0.10049997945316136,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,3,1,0.10199999087490141,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,3,2,0.10110001312568784,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,3,3,0.10869998368434608,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,3,4,0.10160001693293452,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,3,5,0.09940000018104911,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,4,1,0.10149998706765473,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,4,2,0.09899999713525176,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,4,3,0.10229999315924942,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,4,4,0.10040000779554248,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,4,5,0.09940000018104911,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,5,1,0.10150001617148519,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,5,2,0.10120001388713717,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,5,3,0.09970000246539712,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,5,4,0.09970000246539712,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,5,5,0.10040000779554248,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,6,1,0.10149998706765473,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,6,2,0.10150001617148519,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,6,3,0.10130001464858651,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,6,4,0.09940000018104911,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,6,5,0.0990999978967011,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,7,1,0.10989999282173812,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,7,2,0.09879999561235309,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,7,3,0.09940000018104911,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,7,4,0.10389997623860836,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,7,5,0.10269999620504677,6,0,0,0,MOVE_RIGHT,20.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,1,1,0.6403999868780375,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,1,2,0.5385999975260347,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,1,3,0.4116999916732311,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,1,4,0.37579998024739325,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,1,5,0.4799000162165612,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,2,1,0.53039999329485,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,2,2,0.6453999958466738,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,2,3,0.41280000004917383,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,2,4,0.48180000158026814,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,2,5,0.3873000096064061,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,3,1,0.6386999739333987,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,3,2,0.5204000044614077,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,3,3,0.4800999886356294,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,3,4,0.42210001265630126,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,3,5,0.37739999243058264,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,4,1,0.3755000070668757,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,4,2,0.4822000046260655,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,4,3,0.41900001815520227,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,4,4,0.5185999907553196,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,4,5,0.6432999798562378,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,5,1,0.4807000223081559,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,5,2,0.5272000271361321,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,5,3,0.6398999830707908,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,5,4,0.37230001180432737,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,5,5,0.4115999909117818,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,6,1,0.5262999911792576,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,6,2,0.6470000080298632,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,6,3,0.37170000723563135,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,6,4,0.4810999962501228,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,6,5,0.42119997669942677,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,7,1,0.7219999970402569,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,7,2,0.4144000122323632,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,7,3,0.3761999832931906,25,17,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,7,4,0.5297000170685351,22,20,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,7,5,0.6350000039674342,42,0,0,0,MOVE_RIGHT,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,1,1,1.8592000124044716,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,1,2,1.7699000018183142,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,1,3,4.590199998347089,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,1,4,1.7281000036746264,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,1,5,1.9293999939691275,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,2,1,1.8572999979369342,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,2,2,1.6985999827738851,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,2,3,1.857800001744181,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,2,4,3.7287999875843525,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,2,5,1.8425000016577542,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,3,1,1.7217999848071486,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,3,2,1.8327999860048294,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,3,3,3.706100018462166,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,3,4,1.875000016298145,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,3,5,1.8994999991264194,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,4,1,1.6782000020612031,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,4,2,3.690499986987561,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,4,3,1.8368999881204218,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,4,4,1.716600003419444,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,4,5,1.8392000056337565,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,5,1,3.7586999824270606,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,5,2,1.7030999879352748,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,5,3,1.8239000055473298,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,5,4,1.6927999968174845,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,5,5,1.8306999991182238,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,6,1,3.693899983773008,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,6,2,1.8404000147711486,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,6,3,1.7484999843873084,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,6,4,1.7105999868363142,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,6,5,1.8202000064775348,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,7,1,1.8317000067327172,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,7,2,3.693800012115389,258,0,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,7,3,1.6813999973237514,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,7,4,1.8463000014889985,117,33,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,7,5,1.749299990478903,84,42,0,0,MOVE_UP,9.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,1,1,3.5816000017803162,161,211,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,1,2,3.487499983748421,148,158,11,11,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,1,3,3.6640000180341303,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,1,4,3.8761000032536685,251,235,16,13,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,1,5,21.835499996086583,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,2,1,3.694199986057356,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,2,2,3.5120999964419752,148,158,11,11,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,2,3,3.8841000059619546,251,235,16,13,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,2,4,3.5838999901898205,161,211,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,2,5,21.87279998906888,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,3,1,3.4567999828141183,161,211,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,3,2,21.654499985743314,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,3,3,4.240200010826811,251,235,16,13,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,3,4,3.567600011592731,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,3,5,3.513399977236986,148,158,11,11,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,4,1,3.8831000274512917,251,235,16,13,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,4,2,4.34549999772571,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,4,3,3.620699979364872,148,158,11,11,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,4,4,3.502799983834848,161,211,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,4,5,21.907999995164573,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,5,1,21.809900004882365,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,5,2,3.557700023520738,161,211,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,5,3,4.340199986472726,251,235,16,13,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,5,4,3.545299987308681,148,158,11,11,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,5,5,3.544300008798018,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,6,1,3.5077000211458653,148,158,11,11,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,6,2,4.197700007352978,161,211,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,6,3,3.8647000037599355,251,235,16,13,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,6,4,3.5473999741952866,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,6,5,22.021599987056106,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,7,1,3.5856000031344593,272,292,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,7,2,3.46989999525249,148,158,11,11,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,7,3,3.7944000214338303,251,235,16,13,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,7,4,21.737300005042925,1554,0,0,0,MOVE_UP,0.0
+skirmish,Open skirmish,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,7,5,3.4644999832380563,161,211,0,0,MOVE_UP,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,1,1,0.09330001194030046,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,1,1,1,2,0.09469999349676073,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,1,3,0.09379998664371669,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,1,1,1,4,0.09309998131357133,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,1,1,1,5,0.09390001650899649,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,2,1,0.0957000011112541,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,1,1,2,2,0.09400001727044582,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,1,1,2,3,0.09339998359791934,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,2,4,0.0934000127017498,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,1,1,2,5,0.09190000128000975,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,1,1,3,1,0.09519999730400741,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,1,1,3,2,0.0914999982342124,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,1,1,3,3,0.1002000062726438,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,3,4,0.09320001117885113,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,3,5,0.09210000280290842,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,1,1,4,1,0.09320001117885113,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,1,1,4,2,0.12499999138526618,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,4,3,0.09590000263415277,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,1,1,4,4,0.0948999950196594,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,4,5,0.09479999425821006,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,5,1,0.09600000339560211,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,1,1,5,2,0.09509999654255807,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,1,1,5,3,0.09449999197386205,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,1,1,5,4,0.09320001117885113,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,5,5,0.09439999121241271,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,6,1,0.0968000094871968,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,1,1,6,2,0.09320001117885113,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,6,3,0.09379998664371669,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,1,1,6,4,0.0940999889280647,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,1,1,6,5,0.09270000737160444,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,7,1,0.1036000030580908,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,1,1,7,2,0.09469999349676073,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,1,1,7,3,0.09280000813305378,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,7,4,0.09210000280290842,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,1,1,7,5,0.09389998740516603,6,0,0,0,MOVE_LEFT,-9.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,1,1,0.5032999906688929,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,2,2,1,2,0.5956999957561493,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,1,3,0.40869999793358147,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,2,2,1,4,0.3698999935295433,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,2,2,1,5,0.541799992788583,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,2,1,0.4977000062353909,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,2,2,2,2,0.5609999934677035,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,2,2,2,3,0.3890999942086637,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,2,4,0.4109000146854669,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,2,2,2,5,0.8099999977275729,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,2,2,3,1,0.6084999768063426,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,2,2,3,2,0.37029999657534063,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,3,3,0.5148999916855246,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,2,2,3,4,0.5590000073425472,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,3,5,0.4149999876972288,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,2,2,4,1,0.5547000037040561,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,2,2,4,2,0.5753999867010862,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,4,3,0.5145000177435577,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,2,2,4,4,0.3814000228885561,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,4,5,0.41259999852627516,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,2,2,5,1,0.5687999946530908,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,2,2,5,2,0.5871999892406166,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,5,3,0.5188999930396676,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,5,4,0.42050000047311187,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,2,2,5,5,0.37640001391991973,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,6,1,0.5196999991312623,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,6,2,0.41730000521056354,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,2,2,6,3,0.371300004189834,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,2,2,6,4,0.5767999973613769,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,2,2,6,5,0.5551000067498535,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,7,1,0.506600015796721,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,7,2,0.4146000137552619,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,2,2,7,3,0.5462999979499727,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,2,2,7,4,0.3843999875243753,27,15,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,2,2,7,5,0.5776000034529716,42,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,3,3,1,1,1.8551000102888793,80,70,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,1,2,1.575400005094707,93,57,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,1,3,1.821899990318343,85,83,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,3,3,1,4,4.09810000564903,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,3,3,1,5,1.4666000206489116,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,3,3,2,1,1.8724999972619116,80,70,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,2,2,1.5681000077165663,93,57,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,3,3,2,3,1.4576000103261322,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,3,3,2,4,3.6871000193059444,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,2,5,1.8201000057160854,85,83,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,3,3,3,1,3.9896999951452017,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,3,2,1.8431000062264502,85,83,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,3,3,3,3,1.8397000094410032,80,70,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,3,3,3,4,1.4732999843545258,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,3,5,1.4878999791108072,93,57,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,3,3,4,1,1.8681000219658017,80,70,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,3,3,4,2,3.7446999922394753,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,4,3,1.6247000021394342,93,57,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,4,4,1.8517999851610512,85,83,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,3,3,4,5,1.513299997895956,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,3,3,5,1,1.4500000106636435,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,3,3,5,2,1.8352000042796135,80,70,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,3,3,5,3,3.7133999867364764,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,5,4,1.794400013750419,85,83,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,5,5,1.512399991042912,93,57,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,6,1,1.4646000054199249,93,57,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,6,2,1.8959000008180737,85,83,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,3,3,6,3,1.8226999964099377,80,70,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,3,3,6,4,1.58379998174496,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,3,3,6,5,3.704800008563325,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,3,3,7,1,1.4285999932326376,102,66,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,3,3,7,2,1.8624999793246388,80,70,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,7,3,1.8449000199325383,85,83,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,3,3,7,4,4.064899985678494,258,0,0,0,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,7,5,1.4811000146437436,93,57,3,3,MOVE_LEFT,-37.14285714285714
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,4,4,1,1,23.250000027474016,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,4,4,1,2,3.851000015856698,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,1,3,3.7410999939311296,230,160,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,4,4,1,4,5.838700017193332,197,181,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,1,5,5.16479997895658,230,244,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,4,4,2,1,4.8063000140246,197,181,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,4,4,2,2,4.318699997384101,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,2,3,5.234200012637302,230,244,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,2,4,3.875700000207871,230,160,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,4,4,2,5,23.203799995826557,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,4,4,3,1,3.9026999729685485,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,4,4,3,2,4.808600002434105,197,181,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,3,3,5.449100019177422,230,244,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,4,4,3,4,24.24640001845546,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,3,5,4.469300009077415,230,160,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,4,4,4,1,23.276699997950345,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,4,2,3.774700016947463,230,160,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,4,4,4,3,4.919400002108887,197,181,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,4,4,5.071099993074313,230,244,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,4,4,4,5,3.9427000156138092,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,4,4,5,1,4.052700009196997,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,5,2,3.764900000533089,230,160,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,4,4,5,3,4.6756000083405524,197,181,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,4,4,5,4,23.25220001512207,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,5,5,5.3047999972477555,230,244,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,4,4,6,1,4.854200000409037,197,181,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,4,4,6,2,23.399899975629523,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,6,3,5.107800010591745,230,244,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,4,4,6,4,3.8258999993558973,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,6,5,3.8502000097651035,230,160,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_only,Alpha-Beta only,True,True,False,False,4,4,7,1,3.9146000053733587,274,218,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,7,2,3.7100999907124788,230,160,13,13,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,7,3,5.1367999985814095,230,244,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,tactical_full,Heuristic Minimax,False,True,False,False,4,4,7,4,23.471199994673952,1554,0,0,0,MOVE_LEFT,0.0
+skirmish_reply,Skirmish reply,2,3,ab_both,Alpha-Beta + both,True,True,True,True,4,4,7,5,4.83010002062656,197,181,13,13,MOVE_LEFT,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,1,1,0.10239999392069876,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,1,2,0.11039999662898481,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,1,3,0.10270002530887723,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,1,4,0.1196000084746629,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,1,5,0.10229999315924942,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,2,1,0.10229999315924942,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,2,2,0.10209999163635075,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,2,3,0.10240002302452922,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,2,4,0.1033000007737428,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,2,5,0.1033000007737428,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,3,1,0.10420000762678683,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,3,2,0.17869999282993376,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,3,3,0.2544000162743032,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,3,4,0.18289999570697546,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,3,5,0.13490000856108963,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,4,1,0.10519998613744974,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,4,2,0.11330001871101558,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,4,3,0.1373999984934926,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,4,4,0.11490000179037452,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,4,5,0.10639999527484179,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,5,1,0.10830000974237919,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,5,2,0.10199999087490141,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,5,3,0.10469998233020306,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,5,4,0.10070001007989049,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,5,5,0.10060000931844115,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,6,1,0.09940000018104911,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,6,2,0.09850002243183553,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,6,3,0.0982999918051064,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,6,4,0.09800001862458885,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,6,5,0.10650002514012158,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,1,1,7,1,0.10629999451339245,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,1,1,7,2,0.11190000805072486,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,1,1,7,3,0.09899999713525176,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,1,1,7,4,0.09819999104365706,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,1,1,7,5,0.0971999834291637,6,0,0,0,MOVE_UP,9.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,1,1,0.3488000074867159,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,1,2,0.6352000054903328,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,1,3,0.2902999985963106,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,1,4,0.45560000580735505,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,1,5,0.39259999175556004,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,2,1,0.6384000007528812,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,2,2,0.3575000155251473,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,2,3,0.30929999775253236,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,2,4,0.46209999709390104,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,2,5,0.3877999843098223,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,3,1,0.665400002617389,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,3,2,0.3643999807536602,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,3,3,0.39239999023266137,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,3,4,0.44979999074712396,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,3,5,0.3127000236418098,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,4,1,0.6521999894175678,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,4,2,0.46529999235644937,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,4,3,0.3637000045273453,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,4,4,0.3000000142492354,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,4,5,0.38449998828582466,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,5,1,0.6625999812968075,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,5,2,0.4397000011522323,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,5,3,0.41450001299381256,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,5,4,0.29510000604204834,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,5,5,0.44999999227002263,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,6,1,0.46209999709390104,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,6,2,0.6375999946612865,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,6,3,0.39950001519173384,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,6,4,0.3556000010576099,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,6,5,0.3012999950442463,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,2,2,7,1,0.3656000189948827,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,2,2,7,2,0.6379000260494649,42,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,2,2,7,3,0.2893000200856477,20,22,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,2,2,7,4,0.38289997610263526,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,2,2,7,5,0.44999999227002263,17,25,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,1,1,4.025700007332489,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,1,2,1.2206999817863107,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,1,3,1.2605999945662916,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,1,4,1.4275000139605254,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,1,5,1.0195000213570893,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,2,1,1.0142000101041049,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,2,2,3.7025000201538205,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,2,3,1.2426000030245632,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,2,4,1.5330000023823231,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,2,5,1.1953999928664416,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,3,1,1.1916000221390277,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,3,2,1.4378000050783157,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,3,3,1.040400005877018,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,3,4,3.6099999852012843,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,3,5,1.2382999993860722,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,4,1,1.2374999932944775,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,4,2,1.422500004991889,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,4,3,1.330800005234778,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,4,4,3.568800020730123,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,4,5,0.9889000211842358,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,5,1,1.2789000174961984,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,5,2,1.212100003613159,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,5,3,3.5931000020354986,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,5,4,1.4116999809630215,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,5,5,1.0168000007979572,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,6,1,1.4380000066012144,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,6,2,4.042400018079206,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,6,3,1.2929000076837838,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,6,4,1.2618000037036836,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,6,5,1.0193999914918095,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,3,3,7,1,1.2799999967683107,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,3,3,7,2,3.6782999814022332,258,0,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,3,3,7,3,1.2002000003121793,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,3,3,7,4,1.0266000172123313,72,36,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,3,3,7,5,1.7506000003777444,61,47,0,0,MOVE_UP,20.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,1,1,3.1343000009655952,182,202,23,21,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,1,2,3.1111000280361623,119,145,15,15,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,1,3,2.7461000136099756,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,1,4,3.7988999974913895,134,220,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,1,5,21.62399998633191,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,2,1,3.113200014922768,182,202,23,21,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,2,2,3.093699982855469,119,145,15,15,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,2,3,22.3173999984283,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,2,4,2.671499998541549,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,2,5,3.116300009423867,134,220,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,3,1,6.602599984034896,119,145,15,15,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,3,2,3.408999997191131,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,3,3,28.447699995012954,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,3,4,3.0676999886054546,134,220,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,3,5,3.3287999976892024,182,202,23,21,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,4,1,3.2213000231422484,119,145,15,15,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,4,2,3.2353000133298337,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,4,3,3.6785999836865813,134,220,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,4,4,3.2312000112142414,182,202,23,21,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,4,5,22.54559998982586,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,5,1,3.271800000220537,134,220,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,5,2,3.180400002747774,182,202,23,21,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,5,3,22.41059998050332,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,5,4,3.129299991996959,119,145,15,15,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,5,5,3.8146000006236136,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,6,1,6.872999976621941,119,145,15,15,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,6,2,44.83080000500195,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,6,3,9.350700012873858,182,202,23,21,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,6,4,7.098200003383681,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,6,5,5.63299999339506,134,220,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_cache,Alpha-Beta + cache,True,True,False,True,4,4,7,1,8.095900004263967,182,202,23,21,MOVE_UP,0.0
+standard,Standard arena,1,0,tactical_full,Heuristic Minimax,False,True,False,False,4,4,7,2,30.144199990900233,1554,0,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_only,Alpha-Beta only,True,True,False,False,4,4,7,3,5.365400022128597,211,299,0,0,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_both,Alpha-Beta + both,True,True,True,True,4,4,7,4,5.552700022235513,119,145,15,15,MOVE_UP,0.0
+standard,Standard arena,1,0,ab_order,Alpha-Beta + ordering,True,True,True,False,4,4,7,5,4.429399996297434,134,220,0,0,MOVE_UP,0.0
