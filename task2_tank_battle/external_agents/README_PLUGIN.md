@@ -1,6 +1,6 @@
 # External Tank Battle controllers
 
-Place a trusted Python file in `task2_tank_battle/external_agents/`. Press **P** or **Rescan external agents** in the GUI, then cycle the P1 or P2 controller until the filename appears. Files named `_*.py` are skipped. Run a match against any built-in controller or a second plugin. The activity uses the same board rules in the GUI, demo and tournament.
+Place a trusted Python file in `task2_tank_battle/external_agents/`. Press **P** or **Rescan external agents** in the GUI, then select the agent from the P1 or P2 dropdown. Files named `_*.py` are skipped. Run a match against any built-in controller or a second plugin. The activity uses the same board rules in the GUI, demo and tournament.
 
 From the repository root, a Python environment with Task 2 dependencies can launch a known controller directly:
 

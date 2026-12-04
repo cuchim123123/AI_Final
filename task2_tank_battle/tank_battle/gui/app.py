@@ -14,11 +14,11 @@ from ..core.state import GameState
 from ..core.types import Action, SearchMetrics
 from ..factory import SEARCH_CONFIGS, build_agent
 from ..match import MatchSession
+from .animation import TurnAnimation
 from .renderer import ArenaRenderer, BG_COLOR
 from .sidebar import Sidebar
 from .worker import ControllerWorker
 
-_DEPTHS = (1, 2, 3, 4)
 _SPEEDS = (("1× (3 t/s)", 330), ("2× (6 t/s)", 165), ("4× (12 t/s)", 80), ("Max", 15))
 _HUMAN_KEYS = {
     pygame.K_w: Action.MOVE_UP, pygame.K_UP: Action.MOVE_UP,
@@ -41,7 +41,7 @@ class MatchSetup:
 
     @property
     def includes_plugin(self) -> bool:
-        return any(spec.startswith("plugin:") for spec in (self.p1, self.p2))
+        return any(spec.startswith("plugin:") or spec.endswith(".py") for spec in (self.p1, self.p2))
 
 
 class TankBattleApp:
@@ -75,8 +75,8 @@ class TankBattleApp:
         self._manual_step = False
 
         starting_setup = MatchSetup(initial_p1, initial_p2, initial_map, initial_depth)
-        if starting_setup.map_key not in MAPS or starting_setup.depth not in _DEPTHS:
-            raise ValueError("Choose a known map and a GUI search depth between 1 and 4")
+        if initial_map not in MAPS or type(initial_depth) is not int or initial_depth < 1:
+            raise ValueError("Choose a known map and a positive integer search depth")
         self._start_match(replace(starting_setup, p1="heuristic_alphabeta", p2="alphabeta"))
         if defer_plugin_load and starting_setup.includes_plugin:
             self._requested_setup = starting_setup
@@ -85,9 +85,9 @@ class TankBattleApp:
 
         self.arena_renderer = ArenaRenderer(pygame.Rect(16, 16, 700, 708))
         self.sidebar = Sidebar(pygame.Rect(730, 16, 435, 708), {
-            "p1": lambda: self._cycle_controller("p1"),
-            "p2": lambda: self._cycle_controller("p2"),
-            "depth": self._cycle_depth,
+            "p1": lambda: self._open_controller("p1"),
+            "p2": lambda: self._open_controller("p2"),
+            "depth": self._edit_depth,
             "map": self._cycle_map,
             "pause": self.toggle_pause,
             "step": self.request_step,
@@ -120,6 +120,7 @@ class TankBattleApp:
         self.agents = self._load_agents(setup) if agents is None else agents
         self.setup = setup
         self.session = MatchSession(MAPS[setup.map_key]())
+        self.animation: TurnAnimation | None = None
         self.last_metrics: dict[int, SearchMetrics | None] = {1: None, 2: None}
         self.action_log = [f"Match ready on {setup.map_key} (depth {setup.depth})."]
         self.running_sim = False
@@ -127,6 +128,7 @@ class TankBattleApp:
         self._manual_step = False
 
     def _apply_setup(self, setup: MatchSetup) -> None:
+        self.worker.discard_decision()
         self.running_sim = False
         self._decision = None
         self._manual_step = False
@@ -142,20 +144,26 @@ class TankBattleApp:
     def reload_plugins(self, reset_match: bool = True) -> None:
         """Rescan the shared directory, preserving selections by controller key."""
         self.controller_specs = self._discover()
+        self.sidebar.focus = None
         if reset_match:
             self.reset_match()
 
-    def _cycle_controller(self, player: str) -> None:
+    def _change_setting(self, **changes) -> None:
         setup = self._requested_setup or self.setup
-        current = getattr(setup, player)
-        candidates = self.controller_specs
-        index = candidates.index(current) if current in candidates else -1
-        self._apply_setup(replace(setup, **{player: candidates[(index + 1) % len(candidates)]}))
+        updated = replace(setup, **changes)
+        if updated != setup:
+            self._apply_setup(updated)
 
-    def _cycle_depth(self) -> None:
+    def _open_controller(self, player: str) -> None:
         setup = self._requested_setup or self.setup
-        depth = _DEPTHS[(_DEPTHS.index(setup.depth) + 1) % len(_DEPTHS)]
-        self._apply_setup(replace(setup, depth=depth))
+        options = {spec: self._label(spec) for spec in self.controller_specs}
+        selected = getattr(setup, player)
+        options.setdefault(selected, self._label(selected))
+        self.sidebar.open_choices(player, options, selected, lambda spec: self._change_setting(**{player: spec}))
+
+    def _edit_depth(self) -> None:
+        depth = (self._requested_setup or self.setup).depth
+        self.sidebar.edit_depth(depth, lambda value: self._change_setting(depth=value))
 
     def _cycle_map(self) -> None:
         setup = self._requested_setup or self.setup
@@ -164,14 +172,25 @@ class TankBattleApp:
 
     def _cycle_speed(self) -> None:
         self.speed_idx = (self.speed_idx + 1) % len(_SPEEDS)
+        if self.animation:
+            self.animation.advance(pygame.time.get_ticks())
+            self.animation.duration = self._animation_duration()
+
+    def _animation_duration(self) -> int:
+        # Allow two display frames at Max without holding up the next decision.
+        return max(32, _SPEEDS[self.speed_idx][1])
 
     def toggle_pause(self) -> None:
         if self.session.outcome is None and self._requested_setup is None:
             self.running_sim = not self.running_sim
             self.last_step_tick = pygame.time.get_ticks()
+            if self.animation:
+                self.animation.advance(self.last_step_tick)
+                self.animation.paused = not self.running_sim
 
     def reset_match(self) -> None:
         """Discard pending turns and start again with fresh controllers."""
+        self.sidebar.focus = None
         self._start_match(self.setup, self.agents)
         self._apply_setup(self.setup)
 
@@ -215,6 +234,8 @@ class TankBattleApp:
 
     def _apply_decision(self, action: Action, metrics: SearchMetrics | None) -> None:
         player = self.state.current_player
+        before = self.state.clone()
+        advanced = self.state.bullets
         self.session.step(action, record_events=True)
         self.last_metrics[player] = metrics
         elapsed = f" ({metrics.time_s * 1000:.1f} ms)" if metrics else ""
@@ -227,6 +248,9 @@ class TankBattleApp:
             self.action_log.append(f"Player {outcome.winner} wins" if outcome.winner else "Draw")
         self.action_log = self.action_log[-6:]
         self.last_step_tick = pygame.time.get_ticks()
+        self.animation = TurnAnimation(
+            before, self.state, advanced, action, self.last_step_tick, self._animation_duration(),
+        )
 
     def request_step(self) -> None:
         """Allow one AI turn, including while paused."""
@@ -254,7 +278,8 @@ class TankBattleApp:
         agent = self.agents[self.state.current_player]
         if self.session.outcome or agent is None:
             return
-        may_step = self._manual_step or self.running_sim
+        due = pygame.time.get_ticks() - self.last_step_tick >= _SPEEDS[self.speed_idx][1]
+        may_step = self._manual_step or self.running_sim and due
         if self._decision is not None:
             if may_step and self._decision.done():
                 decision = self._decision.result()
@@ -263,27 +288,30 @@ class TankBattleApp:
                 self._apply_decision(*decision)
             return
 
-        due = pygame.time.get_ticks() - self.last_step_tick >= _SPEEDS[self.speed_idx][1]
-        if not self.worker.busy and (self._manual_step or self.running_sim and due):
+        if not self.worker.busy and (self._manual_step or self.running_sim):
             snapshot = self.state.clone()
-            self._decision = self.worker.submit(lambda: self._decide(agent, snapshot))
+            self._decision = self.worker.decide(agent, lambda: self._decide(agent, snapshot))
 
     @staticmethod
     def _label(spec: str) -> str:
         if spec in SEARCH_CONFIGS:
             return SEARCH_CONFIGS[spec].display_name
-        if spec == "human":
-            return "Human"
+        if spec in ("human", "random"):
+            return spec.title()
         return spec
 
     def render_frame(self) -> None:
         self.screen.fill(BG_COLOR)
-        self.arena_renderer.draw(self.screen, self.state)
+        if self.animation:
+            self.animation.advance(pygame.time.get_ticks())
+            if self.animation.progress >= 1:
+                self.animation = None
+        self.arena_renderer.draw(self.screen, self.state, self.animation)
         setup = self._requested_setup or self.setup
         labels = {
             "p1": f"P1   {self._label(setup.p1)}",
             "p2": f"P2   {self._label(setup.p2)}",
-            "depth": f"Depth {setup.depth} ply",
+            "depth": str(setup.depth),
             "map": f"Map {setup.map_key}",
             "pause": "Pause [Space]" if self.running_sim else "Start / Resume [Space]",
             "step": "Step [N]",
@@ -295,7 +323,7 @@ class TankBattleApp:
             status = "Loading selected controllers…"
         elif self.is_human_turn():
             status = f"P{self.state.current_player}   WASD/Arrows move   F/Enter fire   Q stay"
-        elif self._decision is not None:
+        elif self._decision is not None and (not self._decision.done() or not self.running_sim):
             status = "Calculating…" if self.running_sim or self._manual_step else "Paused"
         elif self.worker.busy:
             status = "Waiting for previous controller…"
@@ -312,6 +340,7 @@ class TankBattleApp:
                 self.render_frame()
                 self.clock.tick(60)
         finally:
+            self.worker.discard_decision()
             self._event_loop_active = False
             self._decision = None
             self._requested_setup = None
@@ -328,6 +357,8 @@ class TankBattleApp:
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 return False
+            if self.sidebar.handle_event(event):
+                continue
             if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
                 self.sidebar.click(event.pos)
             elif event.type == pygame.KEYDOWN:

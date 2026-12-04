@@ -20,8 +20,10 @@ def main() -> None:
     parser.add_argument("--p1", default="heuristic_alphabeta_optimized", help="Initial Player 1 controller")
     parser.add_argument("--p2", default="alphabeta", help="Initial Player 2 controller")
     parser.add_argument("--map", default="standard", choices=list(MAPS.keys()))
-    parser.add_argument("--depth", type=int, default=3, choices=[1, 2, 3, 4])
+    parser.add_argument("--depth", type=int, default=3, help="Positive search depth in plies")
     args = parser.parse_args()
+    if args.depth < 1:
+        parser.error("--depth must be a positive integer")
 
     ext_dir = os.path.join(THIS_DIR, "external_agents")
     app = TankBattleApp(

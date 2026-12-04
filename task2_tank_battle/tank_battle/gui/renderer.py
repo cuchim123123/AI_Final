@@ -1,13 +1,14 @@
 """PyGame Arena Renderer for the Tank Battle Game."""
 from __future__ import annotations
 
-from typing import Tuple
+from math import cos, sin
 
 import pygame
 
 from ..core.entities import Base, Bullet, Tank
 from ..core.state import GameState
 from ..core.types import BASE_INITIAL_HP, TANK_INITIAL_HP, WALL_INITIAL_HP
+from .animation import TurnAnimation, tank_pose
 
 # Color Palette (High-Contrast Dark Tactical Theme)
 BG_COLOR = (15, 23, 42)          # Slate 900
@@ -41,7 +42,7 @@ class ArenaRenderer:
         self.font_badge = pygame.font.SysFont(("Consolas", "Menlo"), 15, bold=True)
         self.font_banner = pygame.font.SysFont(("Segoe UI", "Helvetica"), 28, bold=True)
 
-    def draw(self, surface: pygame.Surface, state: GameState) -> None:
+    def draw(self, surface: pygame.Surface, state: GameState, animation: TurnAnimation | None = None) -> None:
         """Draw the complete game arena onto `surface` within `self.rect`."""
         cell_w = self.rect.width // state.width
         cell_h = self.rect.height // state.height
@@ -66,33 +67,59 @@ class ArenaRenderer:
                 pygame.draw.rect(surface, GRID_LINE, tile_rect, 1)
 
         # Draw Destructible Brick Walls (HP = 3, 2, 1)
-        for (r, c), hp in state.walls.items():
+        board = animation.board(state) if animation else state
+        for (r, c), hp in board.walls.items():
             self._draw_brick_wall(surface, origin_x, origin_y, r, c, cell_size, hp)
 
         # Draw Bases (Initial HP = 9)
-        for pid, base in state.bases.items():
+        for base in board.bases.values():
             self._draw_base(surface, origin_x, origin_y, cell_size, base)
 
         # Draw Tanks (Initial HP = 6)
-        for pid, tank in state.tanks.items():
-            self._draw_tank(surface, origin_x, origin_y, cell_size, tank)
+        for pid, tank in board.tanks.items():
+            start = animation.before.tanks[pid] if animation else tank
+            t = min(1.0, animation.progress / animation.move_end) if animation else 1.0
+            row, col, angle = tank_pose(start, tank, t)
+            self._draw_tank(surface, origin_x + round(col * cell_size),
+                            origin_y + round(row * cell_size), cell_size, tank, angle)
 
-        # Draw Active Bullets (Speed = 3 cells/cycle)
-        for bullet in state.bullets:
-            if state.in_bounds(bullet.row, bullet.col):
+        if animation:
+            clip = surface.get_clip()
+            surface.set_clip(clip.clip(pygame.Rect(origin_x, origin_y, board_w, board_h)))
+            self._draw_flights(surface, origin_x, origin_y, cell_size, animation)
+            surface.set_clip(clip)
+        else:
+            for bullet in state.bullets:
                 self._draw_bullet(surface, origin_x, origin_y, cell_size, bullet)
 
-        # Draw Recent Collision Events (Visual Flash Ring)
-        for ev in state.events:
-            pos = ev.get("pos")
-            if pos and state.in_bounds(pos[0], pos[1]):
-                cx = origin_x + pos[1] * cell_size + cell_size // 2
-                cy = origin_y + pos[0] * cell_size + cell_size // 2
-                pygame.draw.circle(surface, (251, 191, 36), (cx, cy), cell_size // 3, 3)
-
-        # 8. Game Over Overlay Banner
-        if state.is_terminal():
+        if state.is_terminal() and not animation:
             self._draw_terminal_banner(surface, origin_x, origin_y, board_w, board_h, state)
+
+    def _draw_flights(self, surface: pygame.Surface, ox: int, oy: int, size: int, anim: TurnAnimation) -> None:
+        for flight in anim.flights:
+            bullet = flight.start
+            dr, dc = bullet.direction.delta
+            arrival = anim.arrival(flight)
+            t = min(1.0, max(0.0, (anim.progress - anim.flight_start) / (arrival - anim.flight_start)))
+            if flight.fired and anim.progress < 0.25:
+                muzzle = (ox + round((bullet.col + 0.5 + dc * 0.46) * size),
+                          oy + round((bullet.row + 0.5 + dr * 0.46) * size))
+                radius = max(2, round(size * 0.18 * (1 - 4 * anim.progress)))
+                pygame.draw.circle(surface, (251, 191, 36), muzzle, radius)
+                pygame.draw.circle(surface, TEXT_WHITE, muzzle, radius // 2)
+            if t < 1 or not flight.removed:
+                # A fresh projectile emerges from the barrel instead of covering the tank ID.
+                start = 0.46 if flight.fired else 0.0
+                offset = round(size * (start + (flight.steps - start) * t))
+                self._draw_bullet(surface, ox + dc * offset, oy + dr * offset, size, bullet)
+        for hit in anim.impacts:
+            age = (anim.progress - anim.arrival(hit)) / 0.32
+            if 0 <= age < 1:
+                row, col = hit.end
+                center = (ox + col * size + size // 2, oy + row * size + size // 2)
+                radius = round(size * (0.16 + 0.32 * age))
+                pygame.draw.circle(surface, (251, 191, 36), center, radius, max(1, round(4 * (1 - age))))
+                pygame.draw.circle(surface, TEXT_WHITE, center, round(size * 0.1 * (1 - age)))
 
     def _draw_brick_wall(
         self,
@@ -169,10 +196,8 @@ class ArenaRenderer:
         )
 
     def _draw_tank(
-        self, surface: pygame.Surface, ox: int, oy: int, size: int, tank: Tank
+        self, surface: pygame.Surface, x: int, y: int, size: int, tank: Tank, angle: float
     ) -> None:
-        x = ox + tank.col * size
-        y = oy + tank.row * size
         cx = x + size // 2
         cy = y + size // 2
 
@@ -197,10 +222,10 @@ class ArenaRenderer:
         pygame.draw.rect(surface, primary, body_rect, 2, border_radius=6)
 
         # Turret gun barrel pointing in tank.direction
-        dr, dc = tank.direction.delta
+        dr, dc = sin(angle), cos(angle)
         barrel_len = size // 2 - 3
-        end_x = cx + dc * barrel_len
-        end_y = cy + dr * barrel_len
+        end_x = cx + round(dc * barrel_len)
+        end_y = cy + round(dr * barrel_len)
         pygame.draw.line(surface, (248, 250, 252), (cx, cy), (end_x, end_y), 5)
         pygame.draw.circle(surface, primary, (cx, cy), max(6, size // 6))
 

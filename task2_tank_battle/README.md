@@ -33,6 +33,8 @@ Each player has one tank and one base. In one cycle the active player issues one
 
 In the GUI, use the two controller selectors for Human, Random, one of the four search presets, the optimized preset, or a discovered plugin. Change the depth, arena, and speed in the sidebar. Space starts or pauses automatic AI turns, N steps one AI turn, R resets, and P rescans external agents. Human input uses WASD or arrows to move, F or Enter to fire, and Q to stay. See the [formulation](docs/formulation.md) for the exact state and evaluator.
 
+Open either controller dropdown and click an option, or use the arrow keys and Enter. Scroll to see additional plugins. Click **Depth (ply)**, type a positive integer and press Enter or click the checkmark to apply it. Escape or clicking outside the field cancels the edit. Changing a controller or depth starts a fresh match. Larger depths can take much longer to search. Reset or change the setup to discard a pending built-in search.
+
 ## External controllers
 
 Place a trusted Python module in `external_agents/`, then press P and select it in either controller slot. The [plugin guide](external_agents/README_PLUGIN.md) specifies the supported class and function entries, snapshot fields, failure behavior and the sample plugin. Students can use the same snapshot and action protocol through the CLI. A copied board is provided on every decision. PyGame applies completed decisions only to the match and ply that requested them.
